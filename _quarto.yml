@@ -83,7 +83,7 @@ format:
     footnotes-hover: true
     date-modified: last-modified
     date: today
-    bibliography: include/bib/psy-548.bib
+    bibliography: [include/bib/psy-548.bib, include/bib/claude.bib]
     csl: include/bib/apa.csl
     html-math-method: mathjax
     code-fold: true
