@@ -1,0 +1,22 @@
+We chose the following function to describe the expected pattern of habituation:
+$h^*_i(t) = \beta^2$exp(-\delta^2(t-1)^2) + \alpha_i^2$.
+Here, the parameters αi, βi, and δi are all constrained to be greater than or equal to zero, and so
+for ease of estimation they are indicated in a quadratic or squared form. This equation indicates
+that level of attention h∗i for each infant i varies with trial t according to a decreasing exponential
+function. h∗i is only one possible function that might be used although this function meets
+several criteria that plausible habituation functions should satisfy such as having a maximum,
+minimum, and smooth or monotonic transition across trials (Thomas & Gilmore, 2002). The
+indexing by i indicates that the parameters of this function are specific to each individual.
+The parameters are also relatively transparent to interpretation. β2
+i represents the magnitude of
+change from the maximum to the minimum. Specifically, β2
+i = h∗(1) − h∗(∞). δ2
+i represents
+the rate of change or “slope” and reflects how quickly the infant’s habituation response declines
+over trials. The larger the value of δ2
+i the more rapidly the infant habituates. In fact, when δ2
+i
+is large a step-like function results. This avoids the need to propose two distinct functions to
+account for rapid vs. slow habituators (Cohen & Menten, 1981). Finally, α2
+i represents the
+minimum or asymptotic level of attention.

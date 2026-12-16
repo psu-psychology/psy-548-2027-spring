@@ -1,6 +1,5 @@
 ---
 title: "Course Introduction"
-subtitle: 2025-08-29
 ---
 
 # Prelude
@@ -68,7 +67,7 @@ subtitle: 2025-08-29
 ## Common themes
 
 - how sensory input "is transformed, reduced, elaborated, stored, recovered and used"; animal umwelt (Mather)
-- less vs. more introspection/deliberation; "“requires
+- less vs. more introspection/deliberation; “requires
 learning”; “isn’t a reflex”; “depends on internally generated brain dynamics”; “needs access to stored models and relationships”; “relies on spatial maps” (Ölveczky)
 - "flexibility, contingency and freedom from immediacy" (Shadlen)
 
@@ -434,16 +433,4 @@ Chapter 1 in @Siegler2021-py
 - Theoretical foundations: Piaget
   - *General Readings*: @Siegler2021-py Chapter 2; @Piaget1952-dm; @Newcombe2013-qy
 
-# Resources
-
-## About
-
-This talk was produced using [Quarto](https://quarto.org), using the [RStudio](https://posit.co/products/open-source/rstudio/)
-Integrated Development Environment (IDE), version 2025.5.1.513.
-
-The source files are in R and R Markdown, then rendered to HTML using the
-[revealJS](https://revealjs.com) framework.
-The HTML slides are hosted in a [GitHub repo](https://github.com/psu-psychology/psy-548-fall) and served by GitHub pages:
-<https://psu-psychology.github.io/psy-548-fall/>
-
-## References
+{{< include _about_refs.qmd >}}

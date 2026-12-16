@@ -5,6 +5,7 @@ project:
     - "*.qmd"
     - "slides/*.qmd"
     - "resources/*.qmd"
+  lib-dir: site_libs
 
 website:
   title: "PSY 548"
@@ -14,10 +15,12 @@ website:
   #   icon: info-circle
   #   dismissable: true
   sidebar:
+    collapse-level: 1
     style: "docked"
     search: true
     contents:
-      - index.qmd
+      - text: "Home"
+        href: index.qmd
       - schedule.qmd
       - evaluation.qmd
       - policies.qmd

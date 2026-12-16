@@ -1425,7 +1425,7 @@
     "href": "slides/wk-02-piaget.html#about",
     "title": "On Piaget",
     "section": "About",
-    "text": "About\nThis talk was produced using Quarto, using the RStudio Integrated Development Environment (IDE), version 2025.5.1.513.\nThe source files are in R and R Markdown, then rendered to HTML using the revealJS framework. The HTML slides are hosted in a GitHub repo and served by GitHub pages: https://psu-psychology.github.io/psy-548-fall/"
+    "text": "About\nThis talk was produced using Quarto, using the RStudio Integrated Development Environment (IDE), version 2026.11.0.203.\nThe source files are in R and R Markdown, then rendered to HTML using the revealJS framework. The HTML slides are hosted in a GitHub repo and served by GitHub pages: https://psu-psychology.github.io/psy-548-2027-spring/"
   },
   {
     "objectID": "slides/wk-02-piaget.html#references",
@@ -1439,7 +1439,7 @@
     "href": "schedule.html",
     "title": "Schedule",
     "section": "",
-    "text": "ImportantAccess to readings\n\n\n\nPlease try to retrieve readings from the library, using the citation and links in the schedule below. Doing so gives the library a more accurate count of article and book usage, and that helps in negotiations with publishers. If\nSome readings will not be readily available. I am working my way through the reading list to make PDFs of these available via Canvas. So, please bear with me. The Canvas folder is here.",
+    "text": "ImportantAccess to readings\n\n\n\nPlease try to retrieve readings from the library, using the citation and links in the schedule below. Doing so gives the library a more accurate count of article and book usage, and that helps in negotiations with publishers.\nSome readings will not be readily available. I am working my way through the reading list to make PDFs of these available via Canvas. So, please bear with me. The Canvas folder is here.",
     "crumbs": [
       "Schedule"
     ]
@@ -1449,7 +1449,7 @@
     "href": "schedule.html#week-01",
     "title": "Schedule",
     "section": "Week 01",
-    "text": "Week 01\n\nFri, August 29, 2025\n\nTopics & Readings\n\nIntroduction to the course\nThe cognitive sensibility\nGeneral Readings: Siegler & Alibali (2021) Chapters 1 & 3; Bayne et al. (2019); Simmering, Triesch, Deák, & Spencer (2010); Ritter, Baxter, & Churchill (2014) Chapter 11\nSlides: | html |\n\n\n\nAssignment\n\nComplete presentation preference survey. (Sign-in with your PSU access ID, e.g., rog1).",
+    "text": "Week 01\nIntroduction to the course\nThe cognitive sensibility\n\nMon, January 11, 2027\n\nResources\n\nGeneral Readings: Siegler & Alibali (2021) Chapters 1 & 3; Bayne et al. (2019); Simmering, Triesch, Deák, & Spencer (2010); Ritter, Baxter, & Churchill (2014) Chapter 11\nSlides: | html |\n\n\n\nAssignment\n\nComplete presentation preference survey. (Sign-in with your PSU access ID, e.g., rog1).",
     "crumbs": [
       "Schedule"
     ]
@@ -1459,7 +1459,7 @@
     "href": "schedule.html#week-02",
     "title": "Schedule",
     "section": "Week 02",
-    "text": "Week 02\n\nFri, September 5, 2025\n\nTopics & Readings\n\nTheoretical foundations: Piaget\n\nGeneral Readings: Siegler & Alibali (2021) Chapter 2; Piaget (1953) Chapter III | pdf on Canvas | ; Newcombe (2013)\nSlides: | html |",
+    "text": "Week 02\nWhat develops and how?\n\nMon, January 18, 2027\n\nResources\n\nRead:\nExplore:\n\nJupyter notebook on Bayley & Denver",
     "crumbs": [
       "Schedule"
     ]
@@ -1469,7 +1469,7 @@
     "href": "schedule.html#week-03",
     "title": "Schedule",
     "section": "Week 03",
-    "text": "Week 03\n\nFri, September 12, 2025\n\nTopics\n\nPiaget: Deep dive\n\nStudent presentation A: How robust is the evidence for Piaget’s trajectories? (Presenter: Alyssa Swift; Discussant: Jingyi He)\n\nRead: Elkind (1961); R. Gelman (1972)\n\nStudent presentation B: When does object permanence emerge? (Presenter: Makenna Luzenski; Discussant: Zeynep Sülün)\n\nRead: R. Baillargeon, Spelke, & Wasserman (1985); Renée Baillargeon (2008)",
+    "text": "Week 03\nBrain and cognitive development\n\nMon, January 25, 2027\n\nResources\n\nRead: Stiles, Brown, Haist, & Jernigan (2015); Johnson (2010)",
     "crumbs": [
       "Schedule"
     ]
@@ -1479,7 +1479,7 @@
     "href": "schedule.html#week-04",
     "title": "Schedule",
     "section": "Week 04",
-    "text": "Week 04\n\nFri, September 19, 2025\n\nTopics & Readings\n\nNativism, core knowlege, and its discontents\n\nGeneral Readings: Spelke & Kinzler (2007); Spencer, Blumberg, et al. (2009); Spelke & Kinzler (2009); Landau (2009); Spencer, Samuelson, et al. (2009)\nSlides: | html |",
+    "text": "Week 04\nPiaget\n\nMon, February 1, 2027\n\nResources\n\nGeneral Readings: Siegler & Alibali (2021) Chapter 2; Piaget (1953) Chapter III | pdf on Canvas | ; Newcombe (2013)\nSlides: | html |",
     "crumbs": [
       "Schedule"
     ]
@@ -1489,7 +1489,7 @@
     "href": "schedule.html#week-05",
     "title": "Schedule",
     "section": "Week 05",
-    "text": "Week 05\n\nFri, September 26, 2025\n\nTopics & Readings\n\n\nNativism and Core Knowledge: Deep dive\n\nStudent Presentation C: How does changing the task inform on the underlying construct(s) about physical knowledge? (Presenter: Carlos Almeida; Discussant: Yeonjin Kim)\n\nRead: Spelke, Breinlinger, Macomber, & Jacobson (1992); Hood, Carey, & Prasada (2000); Keen (2003)\n\nStudent Presentation D: Rich interpretation of group differences in infant looking-time paradigms: How rich is dangerous? Necessary? Productive? (Presenter: Suzy Su; Discussant: Makenna Luzeknski)\n\nRead: Aslin (2007); Paulus (2022); Stahl & Kibbe (2022); Haith (1998)",
+    "text": "Week 05\nPiaget: Deep dive\n\nMon, February 8, 2027\n\nResources\n\nStudent presentation A: How robust is the evidence for Piaget’s trajectories? (Presenter: TBD; Discussant: TBD)\n\nRead: Elkind (1961); Gelman (1972)\n\nStudent presentation B: When does object permanence emerge? (Presenter: TBD; Discussant: TBD)\n\nRead: R. Baillargeon, Spelke, & Wasserman (1985); Renée Baillargeon (2008)",
     "crumbs": [
       "Schedule"
     ]
@@ -1499,7 +1499,7 @@
     "href": "schedule.html#week-06",
     "title": "Schedule",
     "section": "Week 06",
-    "text": "Week 06\n\nFri, October 3, 2025\n\nTopics & Readings\n\nConstructivism & its variants\n\nGeneral Readings: Newcombe (2011b); Mareschal (2011); Spencer & Buss (2011); Newcombe (2011a)\nSlides: | html |",
+    "text": "Week 06\nSociocultural development\n\nMon, February 15, 2027\n\nResources\n\nRead: Siegler & Alibali (2021) Chapter 4; Tomasello (2016)\nSlides: | html |",
     "crumbs": [
       "Schedule"
     ]
@@ -1509,7 +1509,7 @@
     "href": "schedule.html#week-07",
     "title": "Schedule",
     "section": "Week 07",
-    "text": "Week 07\n\nFri, October 10, 2025\n\nConstructivism: Deep dive\n\nStudent Presentation E: How do developmental disorders inform our understanding of cognitive development? (Presenter: Katie Billetdeaux; Discussant: Pratt Srinivasan)\n\nRead: A. Karmiloff-Smith (1998); Annette Karmiloff-Smith (2009)",
+    "text": "Week 07\nSociocultural development: Deep dive\n\nMonday, February 22, 2027\n\nResources\n\nStudent Presentation K: Imitation in cultural learning (Presenter: TBD; Discussant: TBD)\n\nRead: Legare & Nielsen (2015); Herrmann, Legare, Harris, & Whitehouse (2013); Lyons, Young, & Keil (2007)\n\nStudent Presentation L: Gesture (Presenter: TBD; Discusant: TBD)\n\nRead: Novack, Goldin-Meadow, & Woodward (2015); Wakefield, Novack, Congdon, Franconeri, & Goldin-Meadow (2018)",
     "crumbs": [
       "Schedule"
     ]
@@ -1519,7 +1519,17 @@
     "href": "schedule.html#week-08",
     "title": "Schedule",
     "section": "Week 08",
-    "text": "Week 08\n\nFri, October 17, 2025\n\nTopics & Readings\n\nStudent Presentation F: The risks of generalization (Presenter: Gilmore; Discussant: Carlos Almeida) \n\nRead: Packer & Moreno-Dulcey (2022); Kominsky, Lucca, Thomas, Frank, & Hamlin (2022); Lucca et al. (2025)\nSupplemental: Constructivism\n\nEmergentism & dynamic systems\n\nGeneral Readings: Thelen & Bates (2003); Perone & Simmering (2017) OR Thelen & Smith (2007)\nSupplemental: Lorenz System\nSlides: | html |",
+    "text": "Week 08\n\nMonday, March 1, 2027\nPerceptual development\n\nResources\n\nRead:\nExplore:\n\nModeling infant habituation",
+    "crumbs": [
+      "Schedule"
+    ]
+  },
+  {
+    "objectID": "schedule.html#spring-break",
+    "href": "schedule.html#spring-break",
+    "title": "Schedule",
+    "section": "Spring Break",
+    "text": "Spring Break\nNO CLASS",
     "crumbs": [
       "Schedule"
     ]
@@ -1529,7 +1539,7 @@
     "href": "schedule.html#week-09",
     "title": "Schedule",
     "section": "Week 09",
-    "text": "Week 09\n\nFri, October 24, 2025\n\nTopics & Readings\n\nEmergentism & dynamic systems: Deep dive\n\nStudent Presentation G: A connectionist model to explain why infants seem so smart\n\nRead: Munakata, McClelland, Johnson, & Siegler (1997) (Presenter: Zeynep Sülün; Discussant: Caesar Liu)\n\nStudent Presentation H: Emergentism and variants of the A-not-B task\n\nRead: Smith, Thelen, Titzer, & McLin (1999) (Presenter: Natalie Byrd; Discussant: Jiayi Fan)",
+    "text": "Week 09\nLanguage development\n\nMon, March 15, 2027\n\nResources\n\nRead:\nExplore: https://wordbank.stanford.edu",
     "crumbs": [
       "Schedule"
     ]
@@ -1539,7 +1549,7 @@
     "href": "schedule.html#week-10",
     "title": "Schedule",
     "section": "Week 10",
-    "text": "Week 10\n\nFri, October 31, 2025\n\nTopics & Readings\n\nEmbodied cognition\n\nGeneral Readings: Pfeifer & Bongard (2006), Forward, Chapter 1, and Chapter 12; Smith, Jayaraman, Clerkin, & Yu (2018)\nSlides: | html |\n\nStudent Presentation I: Does development gate input to prevent a “blooming, buzzing confusion?” (Presenter Luke Debec: Discussant: Alyssa Swift)\n\nRead: Kretch, Franchak, & Adolph (2014); Franchak, Kretch, & Adolph (2018)\n\nStudent Presentation J: How can AI & robotics inform developmental science? (Presenter: Pratt Srinivasan; Discussant: Hannah Huang)\n\nRead: Ossmy et al. (2018); Ossmy et al. (2024)",
+    "text": "Week 10\nConceptual development\n\nMon, March 22, 2027\n\nResources\n\nGeneral Readings: Siegler & Alibali (2021) Chapter 8; Mandler (1992)\nStudent Presentation N: Naive psychology (Presenter: TBD; Discussant: TBD)\n\nRead: Onishi & Baillargeon (2005); Wellman (2012); Ding, Wellman, Wang, Fu, & Lee (2015)",
     "crumbs": [
       "Schedule"
     ]
@@ -1549,7 +1559,7 @@
     "href": "schedule.html#week-11",
     "title": "Schedule",
     "section": "Week 11",
-    "text": "Week 11\n\nFri, November 7, 2025\n\nTopics & Readings\n\nSociocultural development\n\nRead: Siegler & Alibali (2021) Chapter 4; Tomasello (2016)\nSlides: | html |",
+    "text": "Week 11\nProblem solving\n\nMon, March 29, 2027\n\nResources\n\nRead:",
     "crumbs": [
       "Schedule"
     ]
@@ -1559,7 +1569,7 @@
     "href": "schedule.html#week-12",
     "title": "Schedule",
     "section": "Week 12",
-    "text": "Week 12\n\nFri, November 14, 2025\n\nTopics & Readings\n\nSociocultural development: Deep dive\n\nStudent Presentation K: Imitation in cultural learning (Presenter: Hanna Huang; Discussant: TBD)\n\nRead: Legare & Nielsen (2015); Herrmann, Legare, Harris, & Whitehouse (2013); Lyons, Young, & Keil (2007)\n\nStudent Presentation L: Gesture (Presenter: Jingyi He; Discusant: Katie Billetdeaux)\n\nRead: Novack, Goldin-Meadow, & Woodward (2015); Wakefield, Novack, Congdon, Franconeri, & Goldin-Meadow (2018)",
+    "text": "Week 12\nNativism, core knowlege, and its discontents\n\nMon, April 5, 2027\n\nResources\n\nGeneral Readings: Spelke & Kinzler (2007); Spencer, Blumberg, et al. (2009); Spelke & Kinzler (2009); Landau (2009); Spencer, Samuelson, et al. (2009)\nSlides: | html |",
     "crumbs": [
       "Schedule"
     ]
@@ -1569,17 +1579,7 @@
     "href": "schedule.html#week-13",
     "title": "Schedule",
     "section": "Week 13",
-    "text": "Week 13\n\nFri, November 21, 2025\n\nTopics & Readings\n\nLearning from others\n\nGeneral Readings: S. A. Gelman (2009); Sobel & Kushnir (2013)\n\nSlides: | html |\n\nStudent Presentation M: Learning from testimony (Presenter: TBD; Discussant: Luke Debec)\n\nRead: Harris, Koenig, Corriveau, & Jaswal (2018); Jaswal (2010)",
-    "crumbs": [
-      "Schedule"
-    ]
-  },
-  {
-    "objectID": "schedule.html#thanksgiving-break",
-    "href": "schedule.html#thanksgiving-break",
-    "title": "Schedule",
-    "section": "Thanksgiving Break",
-    "text": "Thanksgiving Break\nNO CLASS",
+    "text": "Week 13\nNativism and Core Knowledge: Deep dive\n\nMon, April 12, 2027\n\nResources\n\nStudent Presentation C: How does changing the task inform on the underlying construct(s) about physical knowledge? (Presenter: TBD; Discussant: TBD)\n\nRead: Spelke, Breinlinger, Macomber, & Jacobson (1992); Hood, Carey, & Prasada (2000); Keen (2003)\n\nStudent Presentation D: Rich interpretation of group differences in infant looking-time paradigms: How rich is dangerous? Necessary? Productive? (Presenter: TBD; Discussant: TBD)\n\nRead: Aslin (2007); Paulus (2022); Stahl & Kibbe (2022); Haith (1998)",
     "crumbs": [
       "Schedule"
     ]
@@ -1589,7 +1589,7 @@
     "href": "schedule.html#week-14",
     "title": "Schedule",
     "section": "Week 14",
-    "text": "Week 14\n\nFri, December 5, 2025\n\nTopics & Readings\n\nConceptual development\n\nGeneral Readings: Siegler & Alibali (2021) Chapter 8; Mandler (1992)\nStudent Presentation N: Naive psychology (Presenter: Jiayi Fan : Discussant: Suzy Su)\n\nRead: Onishi & Baillargeon (2005); Wellman (2012); Ding, Wellman, Wang, Fu, & Lee (2015)",
+    "text": "Week 14\nEmergentism & dynamic systems\n\nMon, April 19, 2027\n\nResources\n\nGeneral Readings: Thelen & Bates (2003); Perone & Simmering (2017) OR Thelen & Smith (2007)\nSupplemental: Lorenz System\nSlides: | html |",
     "crumbs": [
       "Schedule"
     ]
@@ -1599,7 +1599,7 @@
     "href": "schedule.html#week-15",
     "title": "Schedule",
     "section": "Week 15",
-    "text": "Week 15\n\nFri, December 12, 2025\n\nTopics & Readings\n\nSystems\n\nRead: Bronfenbrenner (1977), Oyama, Griffiths, & Gray (2001) pp. 1-6, Hartley (2022)\nStudent Presentation O: Poverty is bad for cognition. (Presenter: Yeonjin Kim; Discussant: TBD)\n\nRead: Taylor, Cooper, Jackson, & Barch (2020), supplemental materials; Amso (2020)\n\nStudent Presentation P: Poverty can be adaptive for cognition. (Presenter: Caesar Liu; Discussant: Natalie Byrd)\n\nRead: Frankenhuis, Panchanathan, & Nettle (2016); Frankenhuis, Vries, Bianchi, & Ellis (2020)",
+    "text": "Week 15\nEmergentism & dynamic systems: Deep dive\n\nMon, April 26, 2027\n\nResources\n\nStudent Presentation G: A connectionist model to explain why infants seem so smart\n\nRead: Munakata, McClelland, Johnson, & Siegler (1997) (Presenter: TBD; Discussant: TBD)\n\nStudent Presentation H: Emergentism and variants of the A-not-B task\n\nRead: Smith, Thelen, Titzer, & McLin (1999) (Presenter: TBD; Discussant: TBD)",
     "crumbs": [
       "Schedule"
     ]
@@ -1737,6 +1737,302 @@
     ]
   },
   {
+    "objectID": "resources/elkind-1961.html",
+    "href": "resources/elkind-1961.html",
+    "title": "Elkind 1961",
+    "section": "",
+    "text": "This page generates data visualizations related to the Elkind (1961) study. In the original paper, the data were presented in tabular form.",
+    "crumbs": [
+      "Resources",
+      "Elkind 1961"
+    ]
+  },
+  {
+    "objectID": "resources/elkind-1961.html#about",
+    "href": "resources/elkind-1961.html#about",
+    "title": "Elkind 1961",
+    "section": "",
+    "text": "This page generates data visualizations related to the Elkind (1961) study. In the original paper, the data were presented in tabular form.",
+    "crumbs": [
+      "Resources",
+      "Elkind 1961"
+    ]
+  },
+  {
+    "objectID": "resources/elkind-1961.html#setup",
+    "href": "resources/elkind-1961.html#setup",
+    "title": "Elkind 1961",
+    "section": "Setup",
+    "text": "Setup\n\n\nCode\nsuppressPackageStartupMessages(library(ggplot2))\nsuppressPackageStartupMessages(library(dplyr))",
+    "crumbs": [
+      "Resources",
+      "Elkind 1961"
+    ]
+  },
+  {
+    "objectID": "resources/elkind-1961.html#table-1",
+    "href": "resources/elkind-1961.html#table-1",
+    "title": "Elkind 1961",
+    "section": "Table 1",
+    "text": "Table 1\n\n\nCode\nage_yrs &lt;- c(5, 6, 7, 8, 9, 10, 11)\nquantity_type &lt;- c(\"mass\", \"weight\", \"volume\")\nage &lt;- rep(age_yrs, length(quantity_type))\nconservation_type &lt;- rep(quantity_type, each = length(age_yrs))\n\npct &lt;- c(19, 51, 70, 72, 86, 94, 92,\n         21, 52, 51, 44, 73, 89, 78,\n         0, 4, 0, 4, 4, 19, 25)\n\nconservation &lt;- data.frame(age = age, type = conservation_type, pct = pct)\n\n\n\n\nCode\nconservation |&gt;\n  ggplot() +\n  geom_point(aes(x = age, y = pct, color = type)) +\n  geom_line(aes(x = age, y = pct, color = type, group = type)) +\n  guides(color = guide_legend(\"Judgment type\")) +\n  ylim(0, 100)\n\n\n\n\n\n\n\n\nFigure 1: Data from Elkind (1961) Table 1 presented as a figure. The percentages indicated are the percent of \\(n\\)=25 children who met the criterion for showing conservation for the indicated property type.",
+    "crumbs": [
+      "Resources",
+      "Elkind 1961"
+    ]
+  },
+  {
+    "objectID": "resources/elkind-1961.html#table-2",
+    "href": "resources/elkind-1961.html#table-2",
+    "title": "Elkind 1961",
+    "section": "Table 2",
+    "text": "Table 2\n\n\nCode\nage_yrs &lt;- c(5, 6, 7, 8, 9, 10, 11)\nexplanation_type &lt;- c(\"romancing\", \"perceptual\", \"specific\", \"general\")\nage &lt;- rep(age_yrs, length(explanation_type))\nexplanation &lt;- rep(explanation_type, each = length(age_yrs))\n\npct &lt;- c(4, 3, 7, 7, 0, 1, 1,\n         85, 64, 53, 57, 36, 31, 33,\n         11, 33, 40, 36, 60, 51, 49,\n         0, 0, 0, 0, 4, 16, 18)\n\nexplanations &lt;- data.frame(age = age, type = explanation, pct = pct)\n\n\n\n\nCode\nexplanations |&gt;\n  ggplot() +\n  geom_point(aes(x = age, y = pct, color = type)) +\n  geom_line(aes(x = age, y = pct, color = type, group = type)) +\n  guides(color = guide_legend(\"Explanation type\")) +\n  ylim(0, 100)\n\n\n\n\n\n\n\n\nFigure 2: Data from Elkind (1961) Table 2 presented as a figure. The percentages indicated are the percent of \\(n\\)=25 children who provided explanations of the indicated type.",
+    "crumbs": [
+      "Resources",
+      "Elkind 1961"
+    ]
+  },
+  {
+    "objectID": "resources/causal-relations.html",
+    "href": "resources/causal-relations.html",
+    "title": "Unpacking causality",
+    "section": "",
+    "text": "This page provides some supporting material related to the problem of what causal relationships the infants described by Piaget (Chapter III from Piaget, 1953) could have inferred given the circumstances they confronted.",
+    "crumbs": [
+      "Resources",
+      "Unpacking causality"
+    ]
+  },
+  {
+    "objectID": "resources/causal-relations.html#about",
+    "href": "resources/causal-relations.html#about",
+    "title": "Unpacking causality",
+    "section": "",
+    "text": "This page provides some supporting material related to the problem of what causal relationships the infants described by Piaget (Chapter III from Piaget, 1953) could have inferred given the circumstances they confronted.",
+    "crumbs": [
+      "Resources",
+      "Unpacking causality"
+    ]
+  },
+  {
+    "objectID": "resources/causal-relations.html#background",
+    "href": "resources/causal-relations.html#background",
+    "title": "Unpacking causality",
+    "section": "Background",
+    "text": "Background\nPiaget describes multiple observations of his children’s behavior while they were lying supine in a bassinet. Various objects, including rattles, were attached to the bassinet at different times. In some circumstances, ribbons attached to these objects were placed in the child’s hand or tied to their limb. When the child grasped the ribbon or it was tied to their limb, certain hand or limb movements could make the objects move and make noise.",
+    "crumbs": [
+      "Resources",
+      "Unpacking causality"
+    ]
+  },
+  {
+    "objectID": "resources/causal-relations.html#components",
+    "href": "resources/causal-relations.html#components",
+    "title": "Unpacking causality",
+    "section": "Components",
+    "text": "Components\nLet’s describe in detail the various components of this situation and their causal links. For simplicity, we’ll focus on a rattle tied to the bassinet handle by a ribbon, with an additional ribbon long enough for the child to grasp or be tied to their limb.\nThe components external to the infant are as follows:\n\n\n\n\n\n\nflowchart TD\n  A[bassinet] &lt;-- connected_to --&gt; B[rattle]\n  B &lt;-- connected_to --&gt; C[ribbon]\n\n\n\n\nFigure 1: Physical state of the infant’s world in the bassinet.\n\n\n\n\n\n\n\n\n\n\n\nflowchart TD\n  D(trunk) &lt;-- connected_to --&gt; E(leg_r)\n  D &lt;-- connected_to --&gt; H(leg_l)\n  D &lt;-- connected_to --&gt; I(arm_r)\n  D &lt;-- connected_to --&gt; J(arm_l)\n  F(head) &lt;-- connected_to --&gt; D\n  G(eyes) &lt;-- connected_to --&gt; F\n  K(ears) &lt;-- connected_to --&gt; F\n\n\n\n\nFigure 2: Physical state of the infant.\n\n\n\n\n\nThese connected_to relationships are physical and bidirectional. This means that movements of one entity can move a connected entity. When the infant moves her trunk, the arms and legs often move, as well.\nSo, when the ribbon is tied around the infant’s right leg, for example, we have the following situation:\n\n\n\n\n\n\nflowchart TD\n  A[bassinet] &lt;-- connected_to --&gt; B[rattle]\n  B &lt;-- connected_to --&gt; C[ribbon]\n  C &lt;-- connected_to --&gt; E\n  D(trunk) &lt;-- connected_to --&gt; E(leg_r)\n  D &lt;-- connected_to --&gt; H(leg_l)\n  D &lt;-- connected_to --&gt; I(arm_r)\n  D &lt;-- connected_to --&gt; J(arm_l)\n  F(head) &lt;-- connected_to --&gt; D\n  G(eyes) &lt;-- connected_to --&gt; F\n  K(ears) &lt;-- connected_to --&gt; F  \n\n\n\n\nFigure 3: Physical state of the infant and bassinet.\n\n\n\n\n\nThis physical situation sets up an interesting psychological situation that Piaget’s observations focus on.\nTo get there, let’s talk about the flow of sensory information. The ribbon is likely to generate tactile stimulation on the skin of the right leg whether or not the leg is moving. The rattle and ribbon can be seen, if the infant’s trunk, head, and eyes are in the right position to see it. The rattle makes sounds if it is moving. These sensory signals project to the nervous system in a one-way, directed flow.\n\n\n\n\n\n\nflowchart TD\n  C[ribbon] ---| tactile_info | I(arm_r)\n  B[rattle] ---| auditory_info | K(ears)\n  C ---| visual_info | G(eyes)\n  B ---| visual_info | G\n  I --&gt; N((nervous_system))\n  G --&gt; N\n  K --&gt; N\n\n\n\n\nFigure 4: Information flow from the environment to the infant’s nervous system.\n\n\n\n\n\nNext, let’s show some of the outflow relationships that have the reverse direction of flow.\n\n\n\n\n\n\nflowchart TD\n  N((nervous_system)) ---|moves| G(eyes)\n  N ---|moves| F(head)\n  F ---|moves| K(ears)\n  F ---|moves| G\n  N ---|moves| I(arm_r)\n  I ---|moves| C[ribbon]\n  C ---|moves| B[rattle]\n\n\n\n\nFigure 5: Information flow from the infant’s nervous system to the environment.\n\n\n\n\n\n\n\n\n\n\n\nNote\n\n\n\nWe do not show here that moving the head and arm can also move the trunk due to the physical connection between body parts. These movements can occur without specific signals from the nervous system.\nThese movements are usually small and not especially important for the story we are telling here.\n\n\nMovements caused by the nervous system have sensory consequences in different forms, sometimes called modalities.\n\n\n\n\n\n\nflowchart TD\n  B[rattle] ---|auditory_info| K(ears)\n  C[ribbon] ---| tactile_info | I(arm_r)\n  B ---| visual_info | G(eyes)\n  C ---| visual_info | G(eyes)\n  I --- N((nervous_system))\n  K --- N\n  G --- N\n\n\n\n\nFigure 6: Information flow resulting from the infant’s movement.\n\n\n\n\n\nWe’re now ready to show a full perception-action-perception cycle that is the precursor of the secondary circular reactions that so fascinated Piaget. We start with the sensory flow before the infant moves and we assume that the rattle and ribbon can be seen.\n\n\n\n\n\n\nflowchart TD\n  B[rattle] ---| visual_info | G(eyes)\n  C[ribbon] ---| visual_info | G\n  C[ribbon] ---| tactile_info | I(arm_r)\n  G --- N((nervous_system))\n  I --- N((nervous_system))\n\n\n\n\nFigure 7\n\n\n\n\n\nThe child moves his right arm and the rattle shakes. The eyes remain fixed on the rattle and ribbon.\n\n\n\n\n\n\nflowchart TD\n  N((nervous_system)) ---| moves | I(arm_r)\n  I ---|moves| C[ribbon]\n  C ---|moves| B[rattle]\n\n\n\n\nFigure 8\n\n\n\n\n\nThe rattle rattles and causes a flow of information back to the nervous system.\n\n\n\n\n\n\nflowchart TD\n  B[rattle] ---|auditory_info| K(ears)\n  C[ribbon] ---| tactile_info | I(arm_r)\n  B ---| visual_info | G(eyes)\n  C ---| visual_info | G(eyes)\n  I --- N((nervous_system))\n  K --- N\n  G --- N\n\n\n\n\nFigure 9\n\n\n\n\n\nSo, the nervous system activity that caused the arm movement also caused the rattle to shake. The cognitive task for the infant is to learn what prior perceptual states (Figure 7) and what action(s) (Figure 8) cause this fortuitous result (Figure 9). That learning involves some change in the nervous_system that links the prior perceptual states and the generated actions together in what Piaget might call a schema.\nIn the figure below, the bold links represent the first perception flow, unbolded links the action flow, and dotted links the subsequent perception flow.\n\n\n\n\n\n\nflowchart TD\n  B[rattle] ===| visual_info | G(eyes)\n  C[ribbon] ===| visual_info | G\n  C[ribbon] ===| tactile_info | I(arm_r)\n  G ===| informs | N((nervous_system))\n  I ===| informs| N((nervous_system))\n  N ---| moves | I(arm_r)\n  I ---| moves | C[ribbon]\n  C ---| moves | B[rattle]\n  B -.-| auditory_info | K(ears)\n  K -.-| informs | N\n\n\n\n\nFigure 10",
+    "crumbs": [
+      "Resources",
+      "Unpacking causality"
+    ]
+  },
+  {
+    "objectID": "resources/causal-relations.html#your-thoughts",
+    "href": "resources/causal-relations.html#your-thoughts",
+    "title": "Unpacking causality",
+    "section": "Your thoughts",
+    "text": "Your thoughts\nDo these kind of causal flow diagrams help you see the complexity of the situation in a more tractable way?\nGilmore has been experimenting with them to help him see what is often hidden or glossed over in many accounts of behavior, psychological phenomena, and neural substrates. While these efforts seem to complicate things initially, they can reveal underlying processes more completely. More complete specification of information flows can lead to better, more useful models.\n\n\n\n\n\nflowchart LR\n  W[world] &lt;---&gt; B(body)\n  B &lt;---&gt; N((nervous_system))\n\n\n\n\n\n\nWould these diagrams make it easier to generate a hierarchical task analysis for the infant in the bassinet? What is the task? Is it different before the infant learns to move the rattle vs. afterward?",
+    "crumbs": [
+      "Resources",
+      "Unpacking causality"
+    ]
+  },
+  {
+    "objectID": "resources/causal-relations.html#afterword",
+    "href": "resources/causal-relations.html#afterword",
+    "title": "Unpacking causality",
+    "section": "Afterword",
+    "text": "Afterword\nGilmore finds it useful to be able to make reproducible box and arrow type diagrams. It’s one of many reasons he spends so much time working in Quarto.",
+    "crumbs": [
+      "Resources",
+      "Unpacking causality"
+    ]
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Cognitive Development",
+    "section": "",
+    "text": "Rick O. Gilmore, Ph.D. \nProfessor of Psychology\nrog1 AT-SIGN psu PERIOD edu\n\nSchedule an appointment: https://doodle.com/mm/rickgilmore/book-a-time\nLab web site: https://gilmore-lab.github.io",
+    "crumbs": [
+      "Home"
+    ]
+  },
+  {
+    "objectID": "index.html#instructor",
+    "href": "index.html#instructor",
+    "title": "Cognitive Development",
+    "section": "",
+    "text": "Rick O. Gilmore, Ph.D. \nProfessor of Psychology\nrog1 AT-SIGN psu PERIOD edu\n\nSchedule an appointment: https://doodle.com/mm/rickgilmore/book-a-time\nLab web site: https://gilmore-lab.github.io",
+    "crumbs": [
+      "Home"
+    ]
+  },
+  {
+    "objectID": "index.html#meeting-time-location",
+    "href": "index.html#meeting-time-location",
+    "title": "Cognitive Development",
+    "section": "Meeting time & location",
+    "text": "Meeting time & location\nFriday, 9:00a - 12:00p\n444 Moore Building",
+    "crumbs": [
+      "Home"
+    ]
+  },
+  {
+    "objectID": "index.html#textbook",
+    "href": "index.html#textbook",
+    "title": "Cognitive Development",
+    "section": "Textbook",
+    "text": "Textbook\n\n\nSiegler, R.S. & Alibali, M.W. (2020), Children’s Thinking (5th ed.), Pearson: Hoboken, NJ.\nPearson site for the text",
+    "crumbs": [
+      "Home"
+    ]
+  },
+  {
+    "objectID": "index.html#articles",
+    "href": "index.html#articles",
+    "title": "Cognitive Development",
+    "section": "Articles",
+    "text": "Articles\nMany of the articles are available via the Penn State Libraries, but there is also a Canvas folder that can be found here. Access is restricted to registered students in PSY 548.",
+    "crumbs": [
+      "Home"
+    ]
+  },
+  {
+    "objectID": "index.html#syllabus",
+    "href": "index.html#syllabus",
+    "title": "Cognitive Development",
+    "section": "Syllabus",
+    "text": "Syllabus\nThis website is the best and most up-to-date source for syllabus-related information. A PDF version is also available.",
+    "crumbs": [
+      "Home"
+    ]
+  },
+  {
+    "objectID": "evaluation.html",
+    "href": "evaluation.html",
+    "title": "Evaluation",
+    "section": "",
+    "text": "Every student will have an opportunity to prepare and deliver a 10-12 min oral presentation about a set of articles at one point in the semester. These presentation opportunities are indicated in the schedule with the following format: “Student Presentation A”. There are 16 such opportunities, A-P.\nThis presentation will be worth 45 points or 45% your overall grade.\nThe presenter must read the target article(s) thoroughly and the general readings in order to link the target papers to the overall themes we are discussing.\n\n\nFor theoretical papers, discuss how the authors’ ideas and arguments relate to the big questions posed in class and how they differ from or are similar to the ideas of other authors we have discussed. What are the key steps in the authors’ argument? What are the most important take-homes?\nFor empirical papers, describe what the authors did, what they found, what the authors think the findings mean, and what are the implications for broader issues we discuss in class.\n\n\n\n\nAs Gilmore’s AP English teacher advised, “be terse, pithy, and pregnant”, meaning be efficient in what you say and say important things.\nYou will get a 10 min warning and be cut-off at 12 min. So, practice your presentation and time it.\nFewer words and more figures are better.\nFewer slides are better. Realistically, a 10-12 min talk shouldn’t have more than 5-8 slides.\n\n\n\n\n\n\n\nWarning\n\n\n\nI continue to struggle to implement these tips myself.",
+    "crumbs": [
+      "Evaluation"
+    ]
+  },
+  {
+    "objectID": "evaluation.html#article-presentations",
+    "href": "evaluation.html#article-presentations",
+    "title": "Evaluation",
+    "section": "",
+    "text": "Every student will have an opportunity to prepare and deliver a 10-12 min oral presentation about a set of articles at one point in the semester. These presentation opportunities are indicated in the schedule with the following format: “Student Presentation A”. There are 16 such opportunities, A-P.\nThis presentation will be worth 45 points or 45% your overall grade.\nThe presenter must read the target article(s) thoroughly and the general readings in order to link the target papers to the overall themes we are discussing.\n\n\nFor theoretical papers, discuss how the authors’ ideas and arguments relate to the big questions posed in class and how they differ from or are similar to the ideas of other authors we have discussed. What are the key steps in the authors’ argument? What are the most important take-homes?\nFor empirical papers, describe what the authors did, what they found, what the authors think the findings mean, and what are the implications for broader issues we discuss in class.\n\n\n\n\nAs Gilmore’s AP English teacher advised, “be terse, pithy, and pregnant”, meaning be efficient in what you say and say important things.\nYou will get a 10 min warning and be cut-off at 12 min. So, practice your presentation and time it.\nFewer words and more figures are better.\nFewer slides are better. Realistically, a 10-12 min talk shouldn’t have more than 5-8 slides.\n\n\n\n\n\n\n\nWarning\n\n\n\nI continue to struggle to implement these tips myself.",
+    "crumbs": [
+      "Evaluation"
+    ]
+  },
+  {
+    "objectID": "evaluation.html#article-discussion",
+    "href": "evaluation.html#article-discussion",
+    "title": "Evaluation",
+    "section": "Article discussion",
+    "text": "Article discussion\nEvery student will have an opportunity to serve as a discussion leader for one of the article presentations. The 10-12 min discussion will follow the presentation. Except in rare cases, you will serve as a discussion leader on a different article from the one you present. The discussion leader must write 3-4 questions and be ready to present them at the end of the presentation to start the discussion.\nSince there are 16 student presentations, there should be an opportunity for everyone to present and discuss an article.\nLeading a discussion will be worth 40 points or 40% your overall grade.\n\n\n\n\n\n\nImportant\n\n\n\nTo ensure that you understand and are covering the material well, you are strongly encouraged to get feedback on your draft presentations during Rick’s office hours on Tuesday, 11-11:45 or at another time scheduled separately via Rick’s scheduler.\nStudents presenting an article may contact and coordinate with the person scheduled to discuss it. If these consultations occur, please indicate them in the presentation.",
+    "crumbs": [
+      "Evaluation"
+    ]
+  },
+  {
+    "objectID": "evaluation.html#general-reading-discussion-questions-and-class-participation",
+    "href": "evaluation.html#general-reading-discussion-questions-and-class-participation",
+    "title": "Evaluation",
+    "section": "General reading discussion questions and class participation",
+    "text": "General reading discussion questions and class participation\nEveryone should closely review the general readings to get an overview of the material and to be prepared for the subsequent presentations and discussions. Every student should write one 1-2 sentence question or comment about each of the general readings by Thursday at noon on the day before class. Submit your questions or comments to this shared Google doc:\nhttps://docs.google.com/document/d/1eAo1FqM-WRg73ascICbfRFNu7pLBvF_s0GGzHIYzSck/edit?usp=sharing\nIf you’re not a presenter or discussion leader, you should read the prompts for the article presentations, but you can skim the presented readings. If you have a burning question you want to ask about a specific paper, add it to the Google doc.\nParticipation in class discussions and the submission of discussion questions or comments is worth 15 points or 15% of your overall grade.",
+    "crumbs": [
+      "Evaluation"
+    ]
+  },
+  {
+    "objectID": "policies.html",
+    "href": "policies.html",
+    "title": "Policies",
+    "section": "",
+    "text": "Students with questions about academic integrity should visit http://www.la.psu.edu/current-students/undergraduate-students/education/academic-integrity.\nPenn State defines academic integrity as the pursuit of scholarly activity in an open, honest and responsible manner. All students should act with personal integrity, respect others dignity, rights and property, and help create and maintain an environment in which all can succeed through the fruits of their efforts (Faculty Senate Policy 49-20). Sanctions for academic misconduct can include a grade of F for the course as well as other penalties.\nUnless you are told otherwise, you must complete all course work entirely on your own, using only sources that have been permitted by your instructor, and you may not assist other students with papers, quizzes, exams, or other assessments. If I allow you to use ideas, images, or word phrases created by another person (e.g., from Course Hero or Chegg) or by generative technology, such as ChatGPT, you must identify their source.\nWhen you complete assignments, remember the ABCs to avoid plagiarism: Always place copied information within quotation marks, include information about the quoted or paraphrased source in a Bibliography, and Cite the source in the body (in the text) of your paper immediately after the quoted or paraphrased information. When in doubt, cite in the text and include the source in a bibliography.\nStudents with questions about academic integrity should ask me or the TA before submitting work.\nStudents facing allegations of academic misconduct may not drop/withdraw from the affected course unless they are cleared of wrongdoing (see G-9: Academic Integrity). Attempted drops will be prevented or reversed, and students will be expected to complete course work and meet course deadlines. Students who are found responsible for academic integrity violations face academic outcomes, which can be severe, and put themselves at jeopardy for other outcomes which may include ineligibility for Dean’s List, pass/fail elections, and grade forgiveness. Students may also face consequences from their home/major program and/or The Schreyer Honors College.",
+    "crumbs": [
+      "Policies"
+    ]
+  },
+  {
+    "objectID": "policies.html#values",
+    "href": "policies.html#values",
+    "title": "Policies",
+    "section": "Values",
+    "text": "Values\n\nPenn State Principles\nThe Pennsylvania State University is a community dedicated to personal and academic excellence. The Penn State Principles were developed to embody the values that we hope our students, faculty, staff, administration, and alumni possess. At the same time, the University is strongly committed to freedom of expression. Consequently, these Principles do not constitute University policy and are not intended to interfere in any way with an individual’s academic or personal freedoms. We hope, however, that individuals will voluntarily endorse these common principles, thereby contributing to the traditions and scholarly heritage left by those who preceded them, and will thus leave Penn State a better place for those who follow.\nI will respect the dignity of all individuals within the Penn State community. The University is committed to creating and maintaining an educational environment that respects the right of all individuals to participate fully in the community. Actions motivated by hate, prejudice, or intolerance violate this principle. I will not engage in any behaviors that compromise or demean the dignity of individuals or groups, including intimidation, stalking, harassment, discrimination, taunting, ridiculing, insulting, or acts of violence. I will demonstrate respect for others by striving to learn from differences between people, ideas, and opinions and by avoiding behaviors that inhibit the ability of other community members to feel safe or welcome as they pursue their academic goals.\nI will practice academic integrity. Academic integrity is a basic guiding principle for all academic activity at Penn State University, allowing the pursuit of scholarly activity in an open, honest, and responsible manner. In accordance with the University Code of Conduct, I will practice integrity in regard to all academic assignments. I will not engage in or tolerate acts of falsification, misrepresentation or deception because such acts of dishonesty violate the fundamental ethical principles of the University community and compromise the worth of work completed by others.\nI will demonstrate social and personal responsibility. The University is a community that promotes learning; any behaviors that are inconsistent with that goal are unacceptable. Irresponsible behaviors, including alcohol or drug abuse and the use of violence against people or property, undermine the educational climate by threatening the physical and mental health of members of the community. I will exercise personal responsibility for my actions and I will make sure that my actions do not interfere with the academic and social environment of the University. I will maintain a high standard of behavior by adhering to the Code of Conduct and respecting the rights of others.\nI will be responsible for my own academic progress and agree to comply with all University policies. The University allows students to identify and achieve their academic goals by providing the information needed to plan the chosen program of study and the necessary educational opportunities, but students assume final responsibility for course scheduling, program planning, and the successful completion of graduation requirements. I will be responsible for seeking the academic and career information needed to meet my educational goals by becoming knowledgeable about the relevant policies, procedures, and rules of the University and academic program, by consulting and meeting with my adviser, and by successfully completing all of the requirements for graduation.\n\n\nPenn State Values\nIntegrity: We act with integrity and honesty in accordance with the highest academic, professional, and ethical standards.\nRespect: We respect and honor the dignity of each person, embrace civil discourse, and foster a diverse and inclusive community.\nResponsibility: We act responsibly, and we are accountable for our decisions, actions, and their consequences.\nDiscovery: We seek and create new knowledge and understanding, and foster creativity and innovation, for the benefit of our communities, society, and the environment.\nExcellence: We strive for excellence in all our endeavors as individuals, an institution, and a leader in higher education.\nCommunity: We work together for the betterment of our University, the communities we serve, and the world.",
+    "crumbs": [
+      "Policies"
+    ]
+  },
+  {
+    "objectID": "resources/a-not-b-models.html",
+    "href": "resources/a-not-b-models.html",
+    "title": "Models of A-not-B",
+    "section": "",
+    "text": "This page provides some additional information relevant to the discussion about Smith, Thelen, Titzer, & McLin (1999) and Munakata, McClelland, Johnson, & Siegler (1997).",
+    "crumbs": [
+      "Resources",
+      "Models of A-not-B"
+    ]
+  },
+  {
+    "objectID": "resources/a-not-b-models.html#about",
+    "href": "resources/a-not-b-models.html#about",
+    "title": "Models of A-not-B",
+    "section": "",
+    "text": "This page provides some additional information relevant to the discussion about Smith, Thelen, Titzer, & McLin (1999) and Munakata, McClelland, Johnson, & Siegler (1997).",
+    "crumbs": [
+      "Resources",
+      "Models of A-not-B"
+    ]
+  },
+  {
+    "objectID": "resources/a-not-b-models.html#thelen2001-dz",
+    "href": "resources/a-not-b-models.html#thelen2001-dz",
+    "title": "Models of A-not-B",
+    "section": "Thelen, Schöner, Scheier, & Smith (2001)",
+    "text": "Thelen, Schöner, Scheier, & Smith (2001)\nThelen, Smith and colleagues followed up on their empirical work in Smith et al. (1999) with a dynamic field model described in Thelen et al. (2001).\nThe modeling effort begins with a task analysis as described in Figure 1.\n\n\n\nThelen et al. (2001) Figure 1\n\n\nThe model begins by describing a movement field.\n\n\n\nThelen et al. (2001) Figure 6\n\n\nThe movement field receives task input and specific input from a separate input field shown below and a memory field (not shown).\n\n\n\nThelen et al. (2001) Figure 8\n\n\nFigures 10 and 11 show illustrations of how the input and memory fields evolve with repeated trials at the A location.\n\n\n\nThelen et al. (2001) Figures 10 and 11",
+    "crumbs": [
+      "Resources",
+      "Models of A-not-B"
+    ]
+  },
+  {
+    "objectID": "resources/a-not-b-models.html#munakata1997-zx",
+    "href": "resources/a-not-b-models.html#munakata1997-zx",
+    "title": "Models of A-not-B",
+    "section": "Munakata et al. (1997)",
+    "text": "Munakata et al. (1997)\nThis figure shows the basic architecture of the network.\n\n\n\nMunakata et al. (1997) Figure 7.\n\n\nThis figure shows how the model’s input maps to the sequence of events that occur in the behavioral task.\n\n\n\nMunakata et al. (1997) Figure 8.\n\n\nThis figure shows how the difference in activation evolves with each epoch of training.\n\n\n\nMunakata et al. (1997) Figure 9.\n\n\n\nThis is illustrated in Figure 9, where we graph the magnitude of a network’s sensitivity to an occluded object reappearing from behind a barrier as a function of training experience and length of occlusion period. The sensitivity depends on the extent to which the network distinguishes between events with and without balls and is defined as the network’s predicted activation for the ball unit at the time step when the ball should reappear (when there is in fact a ball behind the occluder), minus the network’s predicted activation for the ball unit at the same time step, when a ball should not reappear (when in fact no ball was present before the occluder moved in).\n\n– Munakata et al. (1997) p. 699\nThe following two figures show the activation of the internal units in different phases of the simulation.\n\n\n\nMunakata et al. (1997) Figure 11.\n\n\n\n\n\nMunakata et al. (1997) Figure 12.",
+    "crumbs": [
+      "Resources",
+      "Models of A-not-B"
+    ]
+  },
+  {
+    "objectID": "resources/a-not-b-models.html#models-as-maps",
+    "href": "resources/a-not-b-models.html#models-as-maps",
+    "title": "Models of A-not-B",
+    "section": "Models as maps",
+    "text": "Models as maps\n\\[y_i=A+B+A*B+\\epsilon_i\\]",
+    "crumbs": [
+      "Resources",
+      "Models of A-not-B"
+    ]
+  },
+  {
     "objectID": "resources/constructivism.html",
     "href": "resources/constructivism.html",
     "title": "Constructivism",
@@ -1814,300 +2110,11 @@
     ]
   },
   {
-    "objectID": "resources/a-not-b-models.html",
-    "href": "resources/a-not-b-models.html",
-    "title": "Models of A-not-B",
+    "objectID": "resources/hab.html",
+    "href": "resources/hab.html",
+    "title": "",
     "section": "",
-    "text": "This page provides some additional information relevant to the discussion about Smith, Thelen, Titzer, & McLin (1999) and Munakata, McClelland, Johnson, & Siegler (1997).",
-    "crumbs": [
-      "Resources",
-      "Models of A-not-B"
-    ]
-  },
-  {
-    "objectID": "resources/a-not-b-models.html#about",
-    "href": "resources/a-not-b-models.html#about",
-    "title": "Models of A-not-B",
-    "section": "",
-    "text": "This page provides some additional information relevant to the discussion about Smith, Thelen, Titzer, & McLin (1999) and Munakata, McClelland, Johnson, & Siegler (1997).",
-    "crumbs": [
-      "Resources",
-      "Models of A-not-B"
-    ]
-  },
-  {
-    "objectID": "resources/a-not-b-models.html#thelen2001-dz",
-    "href": "resources/a-not-b-models.html#thelen2001-dz",
-    "title": "Models of A-not-B",
-    "section": "Thelen, Schöner, Scheier, & Smith (2001)",
-    "text": "Thelen, Schöner, Scheier, & Smith (2001)\nThelen, Smith and colleagues followed up on their empirical work in Smith et al. (1999) with a dynamic field model described in Thelen et al. (2001).\nThe modeling effort begins with a task analysis as described in Figure 1.\n\n\n\nThelen et al. (2001) Figure 1\n\n\nThe model begins by describing a movement field.\n\n\n\nThelen et al. (2001) Figure 6\n\n\nThe movement field receives task input and specific input from a separate input field shown below and a memory field (not shown).\n\n\n\nThelen et al. (2001) Figure 8\n\n\nFigures 10 and 11 show illustrations of how the input and memory fields evolve with repeated trials at the A location.\n\n\n\nThelen et al. (2001) Figures 10 and 11",
-    "crumbs": [
-      "Resources",
-      "Models of A-not-B"
-    ]
-  },
-  {
-    "objectID": "resources/a-not-b-models.html#munakata1997-zx",
-    "href": "resources/a-not-b-models.html#munakata1997-zx",
-    "title": "Models of A-not-B",
-    "section": "Munakata et al. (1997)",
-    "text": "Munakata et al. (1997)\nThis figure shows the basic architecture of the network.\n\n\n\nMunakata et al. (1997) Figure 7.\n\n\nThis figure shows how the model’s input maps to the sequence of events that occur in the behavioral task.\n\n\n\nMunakata et al. (1997) Figure 8.\n\n\nThis figure shows how the difference in activation evolves with each epoch of training.\n\n\n\nMunakata et al. (1997) Figure 9.\n\n\n\nThis is illustrated in Figure 9, where we graph the magnitude of a network’s sensitivity to an occluded object reappearing from behind a barrier as a function of training experience and length of occlusion period. The sensitivity depends on the extent to which the network distinguishes between events with and without balls and is defined as the network’s predicted activation for the ball unit at the time step when the ball should reappear (when there is in fact a ball behind the occluder), minus the network’s predicted activation for the ball unit at the same time step, when a ball should not reappear (when in fact no ball was present before the occluder moved in).\n\n– Munakata et al. (1997) p. 699\nThe following two figures show the activation of the internal units in different phases of the simulation.\n\n\n\nMunakata et al. (1997) Figure 11.\n\n\n\n\n\nMunakata et al. (1997) Figure 12.",
-    "crumbs": [
-      "Resources",
-      "Models of A-not-B"
-    ]
-  },
-  {
-    "objectID": "resources/a-not-b-models.html#models-as-maps",
-    "href": "resources/a-not-b-models.html#models-as-maps",
-    "title": "Models of A-not-B",
-    "section": "Models as maps",
-    "text": "Models as maps\n\\[y_i=A+B+A*B+\\epsilon_i\\]",
-    "crumbs": [
-      "Resources",
-      "Models of A-not-B"
-    ]
-  },
-  {
-    "objectID": "index.html",
-    "href": "index.html",
-    "title": "Cognitive Development • Fall 2025",
-    "section": "",
-    "text": "Rick O. Gilmore, Ph.D. \nProfessor of Psychology\nrog1 AT-SIGN psu PERIOD edu\n\nSchedule an appointment: https://doodle.com/mm/rickgilmore/book-a-time\nLab web site: https://gilmore-lab.github.io",
-    "crumbs": [
-      "Cognitive Development • Fall 2025"
-    ]
-  },
-  {
-    "objectID": "index.html#instructor",
-    "href": "index.html#instructor",
-    "title": "Cognitive Development • Fall 2025",
-    "section": "",
-    "text": "Rick O. Gilmore, Ph.D. \nProfessor of Psychology\nrog1 AT-SIGN psu PERIOD edu\n\nSchedule an appointment: https://doodle.com/mm/rickgilmore/book-a-time\nLab web site: https://gilmore-lab.github.io",
-    "crumbs": [
-      "Cognitive Development • Fall 2025"
-    ]
-  },
-  {
-    "objectID": "index.html#meeting-time-location",
-    "href": "index.html#meeting-time-location",
-    "title": "Cognitive Development • Fall 2025",
-    "section": "Meeting time & location",
-    "text": "Meeting time & location\nFriday, 9:00a - 12:00p\n444 Moore Building",
-    "crumbs": [
-      "Cognitive Development • Fall 2025"
-    ]
-  },
-  {
-    "objectID": "index.html#textbook",
-    "href": "index.html#textbook",
-    "title": "Cognitive Development • Fall 2025",
-    "section": "Textbook",
-    "text": "Textbook\n\n\nSiegler, R.S. & Alibali, M.W. (2020), Children’s Thinking (5th ed.), Pearson: Hoboken, NJ.\nPearson site for the text",
-    "crumbs": [
-      "Cognitive Development • Fall 2025"
-    ]
-  },
-  {
-    "objectID": "index.html#articles",
-    "href": "index.html#articles",
-    "title": "Cognitive Development • Fall 2025",
-    "section": "Articles",
-    "text": "Articles\nMany of the articles are available via the Penn State Libraries, but there is also a Canvas folder that can be found here. Access is restricted to registered students in PSY 548.",
-    "crumbs": [
-      "Cognitive Development • Fall 2025"
-    ]
-  },
-  {
-    "objectID": "index.html#syllabus",
-    "href": "index.html#syllabus",
-    "title": "Cognitive Development • Fall 2025",
-    "section": "Syllabus",
-    "text": "Syllabus\nThis website is the best and most up-to-date source for syllabus-related information. A PDF version is also available.",
-    "crumbs": [
-      "Cognitive Development • Fall 2025"
-    ]
-  },
-  {
-    "objectID": "evaluation.html",
-    "href": "evaluation.html",
-    "title": "Evaluation",
-    "section": "",
-    "text": "Every student will have an opportunity to prepare and deliver a 10-12 min oral presentation about a set of articles at one point in the semester. These presentation opportunities are indicated in the schedule with the following format: “Student Presentation A”. There are 16 such opportunities, A-P.\nThis presentation will be worth 45 points or 45% your overall grade.\nThe presenter must read the target article(s) thoroughly and the general readings in order to link the target papers to the overall themes we are discussing.\n\n\nFor theoretical papers, discuss how the authors’ ideas and arguments relate to the big questions posed in class and how they differ from or are similar to the ideas of other authors we have discussed. What are the key steps in the authors’ argument? What are the most important take-homes?\nFor empirical papers, describe what the authors did, what they found, what the authors think the findings mean, and what are the implications for broader issues we discuss in class.\n\n\n\n\nAs Gilmore’s AP English teacher advised, “be terse, pithy, and pregnant”, meaning be efficient in what you say and say important things.\nYou will get a 10 min warning and be cut-off at 12 min. So, practice your presentation and time it.\nFewer words and more figures are better.\nFewer slides are better. Realistically, a 10-12 min talk shouldn’t have more than 5-8 slides.\n\n\n\n\n\n\n\nWarning\n\n\n\nI continue to struggle to implement these tips myself.",
-    "crumbs": [
-      "Evaluation"
-    ]
-  },
-  {
-    "objectID": "evaluation.html#article-presentations",
-    "href": "evaluation.html#article-presentations",
-    "title": "Evaluation",
-    "section": "",
-    "text": "Every student will have an opportunity to prepare and deliver a 10-12 min oral presentation about a set of articles at one point in the semester. These presentation opportunities are indicated in the schedule with the following format: “Student Presentation A”. There are 16 such opportunities, A-P.\nThis presentation will be worth 45 points or 45% your overall grade.\nThe presenter must read the target article(s) thoroughly and the general readings in order to link the target papers to the overall themes we are discussing.\n\n\nFor theoretical papers, discuss how the authors’ ideas and arguments relate to the big questions posed in class and how they differ from or are similar to the ideas of other authors we have discussed. What are the key steps in the authors’ argument? What are the most important take-homes?\nFor empirical papers, describe what the authors did, what they found, what the authors think the findings mean, and what are the implications for broader issues we discuss in class.\n\n\n\n\nAs Gilmore’s AP English teacher advised, “be terse, pithy, and pregnant”, meaning be efficient in what you say and say important things.\nYou will get a 10 min warning and be cut-off at 12 min. So, practice your presentation and time it.\nFewer words and more figures are better.\nFewer slides are better. Realistically, a 10-12 min talk shouldn’t have more than 5-8 slides.\n\n\n\n\n\n\n\nWarning\n\n\n\nI continue to struggle to implement these tips myself.",
-    "crumbs": [
-      "Evaluation"
-    ]
-  },
-  {
-    "objectID": "evaluation.html#article-discussion",
-    "href": "evaluation.html#article-discussion",
-    "title": "Evaluation",
-    "section": "Article discussion",
-    "text": "Article discussion\nEvery student will have an opportunity to serve as a discussion leader for one of the article presentations. The 10-12 min discussion will follow the presentation. Except in rare cases, you will serve as a discussion leader on a different article from the one you present. The discussion leader must write 3-4 questions and be ready to present them at the end of the presentation to start the discussion.\nSince there are 16 student presentations, there should be an opportunity for everyone to present and discuss an article.\nLeading a discussion will be worth 40 points or 40% your overall grade.\n\n\n\n\n\n\nImportant\n\n\n\nTo ensure that you understand and are covering the material well, you are strongly encouraged to get feedback on your draft presentations during Rick’s office hours on Tuesday, 11-11:45 or at another time scheduled separately via Rick’s scheduler.\nStudents presenting an article may contact and coordinate with the person scheduled to discuss it. If these consultations occur, please indicate them in the presentation.",
-    "crumbs": [
-      "Evaluation"
-    ]
-  },
-  {
-    "objectID": "evaluation.html#general-reading-discussion-questions-and-class-participation",
-    "href": "evaluation.html#general-reading-discussion-questions-and-class-participation",
-    "title": "Evaluation",
-    "section": "General reading discussion questions and class participation",
-    "text": "General reading discussion questions and class participation\nEveryone should closely review the general readings to get an overview of the material and to be prepared for the subsequent presentations and discussions. Every student should write one 1-2 sentence question or comment about each of the general readings by Thursday at noon on the day before class. Submit your questions or comments to this shared Google doc:\nhttps://docs.google.com/document/d/1eAo1FqM-WRg73ascICbfRFNu7pLBvF_s0GGzHIYzSck/edit?usp=sharing\nIf you’re not a presenter or discussion leader, you should read the prompts for the article presentations, but you can skim the presented readings. If you have a burning question you want to ask about a specific paper, add it to the Google doc.\nParticipation in class discussions and the submission of discussion questions or comments is worth 15 points or 15% of your overall grade.",
-    "crumbs": [
-      "Evaluation"
-    ]
-  },
-  {
-    "objectID": "policies.html",
-    "href": "policies.html",
-    "title": "Policies",
-    "section": "",
-    "text": "Students with questions about academic integrity should visit http://www.la.psu.edu/current-students/undergraduate-students/education/academic-integrity.\nPenn State defines academic integrity as the pursuit of scholarly activity in an open, honest and responsible manner. All students should act with personal integrity, respect others dignity, rights and property, and help create and maintain an environment in which all can succeed through the fruits of their efforts (Faculty Senate Policy 49-20). Sanctions for academic misconduct can include a grade of F for the course as well as other penalties.\nUnless you are told otherwise, you must complete all course work entirely on your own, using only sources that have been permitted by your instructor, and you may not assist other students with papers, quizzes, exams, or other assessments. If I allow you to use ideas, images, or word phrases created by another person (e.g., from Course Hero or Chegg) or by generative technology, such as ChatGPT, you must identify their source.\nWhen you complete assignments, remember the ABCs to avoid plagiarism: Always place copied information within quotation marks, include information about the quoted or paraphrased source in a Bibliography, and Cite the source in the body (in the text) of your paper immediately after the quoted or paraphrased information. When in doubt, cite in the text and include the source in a bibliography.\nStudents with questions about academic integrity should ask me or the TA before submitting work.\nStudents facing allegations of academic misconduct may not drop/withdraw from the affected course unless they are cleared of wrongdoing (see G-9: Academic Integrity). Attempted drops will be prevented or reversed, and students will be expected to complete course work and meet course deadlines. Students who are found responsible for academic integrity violations face academic outcomes, which can be severe, and put themselves at jeopardy for other outcomes which may include ineligibility for Dean’s List, pass/fail elections, and grade forgiveness. Students may also face consequences from their home/major program and/or The Schreyer Honors College.",
-    "crumbs": [
-      "Policies"
-    ]
-  },
-  {
-    "objectID": "policies.html#values",
-    "href": "policies.html#values",
-    "title": "Policies",
-    "section": "Values",
-    "text": "Values\n\nPenn State Principles\nThe Pennsylvania State University is a community dedicated to personal and academic excellence. The Penn State Principles were developed to embody the values that we hope our students, faculty, staff, administration, and alumni possess. At the same time, the University is strongly committed to freedom of expression. Consequently, these Principles do not constitute University policy and are not intended to interfere in any way with an individual’s academic or personal freedoms. We hope, however, that individuals will voluntarily endorse these common principles, thereby contributing to the traditions and scholarly heritage left by those who preceded them, and will thus leave Penn State a better place for those who follow.\nI will respect the dignity of all individuals within the Penn State community. The University is committed to creating and maintaining an educational environment that respects the right of all individuals to participate fully in the community. Actions motivated by hate, prejudice, or intolerance violate this principle. I will not engage in any behaviors that compromise or demean the dignity of individuals or groups, including intimidation, stalking, harassment, discrimination, taunting, ridiculing, insulting, or acts of violence. I will demonstrate respect for others by striving to learn from differences between people, ideas, and opinions and by avoiding behaviors that inhibit the ability of other community members to feel safe or welcome as they pursue their academic goals.\nI will practice academic integrity. Academic integrity is a basic guiding principle for all academic activity at Penn State University, allowing the pursuit of scholarly activity in an open, honest, and responsible manner. In accordance with the University Code of Conduct, I will practice integrity in regard to all academic assignments. I will not engage in or tolerate acts of falsification, misrepresentation or deception because such acts of dishonesty violate the fundamental ethical principles of the University community and compromise the worth of work completed by others.\nI will demonstrate social and personal responsibility. The University is a community that promotes learning; any behaviors that are inconsistent with that goal are unacceptable. Irresponsible behaviors, including alcohol or drug abuse and the use of violence against people or property, undermine the educational climate by threatening the physical and mental health of members of the community. I will exercise personal responsibility for my actions and I will make sure that my actions do not interfere with the academic and social environment of the University. I will maintain a high standard of behavior by adhering to the Code of Conduct and respecting the rights of others.\nI will be responsible for my own academic progress and agree to comply with all University policies. The University allows students to identify and achieve their academic goals by providing the information needed to plan the chosen program of study and the necessary educational opportunities, but students assume final responsibility for course scheduling, program planning, and the successful completion of graduation requirements. I will be responsible for seeking the academic and career information needed to meet my educational goals by becoming knowledgeable about the relevant policies, procedures, and rules of the University and academic program, by consulting and meeting with my adviser, and by successfully completing all of the requirements for graduation.\n\n\nPenn State Values\nIntegrity: We act with integrity and honesty in accordance with the highest academic, professional, and ethical standards.\nRespect: We respect and honor the dignity of each person, embrace civil discourse, and foster a diverse and inclusive community.\nResponsibility: We act responsibly, and we are accountable for our decisions, actions, and their consequences.\nDiscovery: We seek and create new knowledge and understanding, and foster creativity and innovation, for the benefit of our communities, society, and the environment.\nExcellence: We strive for excellence in all our endeavors as individuals, an institution, and a leader in higher education.\nCommunity: We work together for the betterment of our University, the communities we serve, and the world.",
-    "crumbs": [
-      "Policies"
-    ]
-  },
-  {
-    "objectID": "resources/causal-relations.html",
-    "href": "resources/causal-relations.html",
-    "title": "Unpacking causality",
-    "section": "",
-    "text": "This page provides some supporting material related to the problem of what causal relationships the infants described by Piaget (Chapter III from Piaget, 1953) could have inferred given the circumstances they confronted.",
-    "crumbs": [
-      "Resources",
-      "Unpacking causality"
-    ]
-  },
-  {
-    "objectID": "resources/causal-relations.html#about",
-    "href": "resources/causal-relations.html#about",
-    "title": "Unpacking causality",
-    "section": "",
-    "text": "This page provides some supporting material related to the problem of what causal relationships the infants described by Piaget (Chapter III from Piaget, 1953) could have inferred given the circumstances they confronted.",
-    "crumbs": [
-      "Resources",
-      "Unpacking causality"
-    ]
-  },
-  {
-    "objectID": "resources/causal-relations.html#background",
-    "href": "resources/causal-relations.html#background",
-    "title": "Unpacking causality",
-    "section": "Background",
-    "text": "Background\nPiaget describes multiple observations of his children’s behavior while they were lying supine in a bassinet. Various objects, including rattles, were attached to the bassinet at different times. In some circumstances, ribbons attached to these objects were placed in the child’s hand or tied to their limb. When the child grasped the ribbon or it was tied to their limb, certain hand or limb movements could make the objects move and make noise.",
-    "crumbs": [
-      "Resources",
-      "Unpacking causality"
-    ]
-  },
-  {
-    "objectID": "resources/causal-relations.html#components",
-    "href": "resources/causal-relations.html#components",
-    "title": "Unpacking causality",
-    "section": "Components",
-    "text": "Components\nLet’s describe in detail the various components of this situation and their causal links. For simplicity, we’ll focus on a rattle tied to the bassinet handle by a ribbon, with an additional ribbon long enough for the child to grasp or be tied to their limb.\nThe components external to the infant are as follows:\n\n\n\n\n\n\nflowchart TD\n  A[bassinet] &lt;-- connected_to --&gt; B[rattle]\n  B &lt;-- connected_to --&gt; C[ribbon]\n\n\n\n\nFigure 1: Physical state of the infant’s world in the bassinet.\n\n\n\n\n\n\n\n\n\n\n\nflowchart TD\n  D(trunk) &lt;-- connected_to --&gt; E(leg_r)\n  D &lt;-- connected_to --&gt; H(leg_l)\n  D &lt;-- connected_to --&gt; I(arm_r)\n  D &lt;-- connected_to --&gt; J(arm_l)\n  F(head) &lt;-- connected_to --&gt; D\n  G(eyes) &lt;-- connected_to --&gt; F\n  K(ears) &lt;-- connected_to --&gt; F\n\n\n\n\nFigure 2: Physical state of the infant.\n\n\n\n\n\nThese connected_to relationships are physical and bidirectional. This means that movements of one entity can move a connected entity. When the infant moves her trunk, the arms and legs often move, as well.\nSo, when the ribbon is tied around the infant’s right leg, for example, we have the following situation:\n\n\n\n\n\n\nflowchart TD\n  A[bassinet] &lt;-- connected_to --&gt; B[rattle]\n  B &lt;-- connected_to --&gt; C[ribbon]\n  C &lt;-- connected_to --&gt; E\n  D(trunk) &lt;-- connected_to --&gt; E(leg_r)\n  D &lt;-- connected_to --&gt; H(leg_l)\n  D &lt;-- connected_to --&gt; I(arm_r)\n  D &lt;-- connected_to --&gt; J(arm_l)\n  F(head) &lt;-- connected_to --&gt; D\n  G(eyes) &lt;-- connected_to --&gt; F\n  K(ears) &lt;-- connected_to --&gt; F  \n\n\n\n\nFigure 3: Physical state of the infant and bassinet.\n\n\n\n\n\nThis physical situation sets up an interesting psychological situation that Piaget’s observations focus on.\nTo get there, let’s talk about the flow of sensory information. The ribbon is likely to generate tactile stimulation on the skin of the right leg whether or not the leg is moving. The rattle and ribbon can be seen, if the infant’s trunk, head, and eyes are in the right position to see it. The rattle makes sounds if it is moving. These sensory signals project to the nervous system in a one-way, directed flow.\n\n\n\n\n\n\nflowchart TD\n  C[ribbon] ---| tactile_info | I(arm_r)\n  B[rattle] ---| auditory_info | K(ears)\n  C ---| visual_info | G(eyes)\n  B ---| visual_info | G\n  I --&gt; N((nervous_system))\n  G --&gt; N\n  K --&gt; N\n\n\n\n\nFigure 4: Information flow from the environment to the infant’s nervous system.\n\n\n\n\n\nNext, let’s show some of the outflow relationships that have the reverse direction of flow.\n\n\n\n\n\n\nflowchart TD\n  N((nervous_system)) ---|moves| G(eyes)\n  N ---|moves| F(head)\n  F ---|moves| K(ears)\n  F ---|moves| G\n  N ---|moves| I(arm_r)\n  I ---|moves| C[ribbon]\n  C ---|moves| B[rattle]\n\n\n\n\nFigure 5: Information flow from the infant’s nervous system to the environment.\n\n\n\n\n\n\n\n\n\n\n\nNote\n\n\n\nWe do not show here that moving the head and arm can also move the trunk due to the physical connection between body parts. These movements can occur without specific signals from the nervous system.\nThese movements are usually small and not especially important for the story we are telling here.\n\n\nMovements caused by the nervous system have sensory consequences in different forms, sometimes called modalities.\n\n\n\n\n\n\nflowchart TD\n  B[rattle] ---|auditory_info| K(ears)\n  C[ribbon] ---| tactile_info | I(arm_r)\n  B ---| visual_info | G(eyes)\n  C ---| visual_info | G(eyes)\n  I --- N((nervous_system))\n  K --- N\n  G --- N\n\n\n\n\nFigure 6: Information flow resulting from the infant’s movement.\n\n\n\n\n\nWe’re now ready to show a full perception-action-perception cycle that is the precursor of the secondary circular reactions that so fascinated Piaget. We start with the sensory flow before the infant moves and we assume that the rattle and ribbon can be seen.\n\n\n\n\n\n\nflowchart TD\n  B[rattle] ---| visual_info | G(eyes)\n  C[ribbon] ---| visual_info | G\n  C[ribbon] ---| tactile_info | I(arm_r)\n  G --- N((nervous_system))\n  I --- N((nervous_system))\n\n\n\n\nFigure 7\n\n\n\n\n\nThe child moves his right arm and the rattle shakes. The eyes remain fixed on the rattle and ribbon.\n\n\n\n\n\n\nflowchart TD\n  N((nervous_system)) ---| moves | I(arm_r)\n  I ---|moves| C[ribbon]\n  C ---|moves| B[rattle]\n\n\n\n\nFigure 8\n\n\n\n\n\nThe rattle rattles and causes a flow of information back to the nervous system.\n\n\n\n\n\n\nflowchart TD\n  B[rattle] ---|auditory_info| K(ears)\n  C[ribbon] ---| tactile_info | I(arm_r)\n  B ---| visual_info | G(eyes)\n  C ---| visual_info | G(eyes)\n  I --- N((nervous_system))\n  K --- N\n  G --- N\n\n\n\n\nFigure 9\n\n\n\n\n\nSo, the nervous system activity that caused the arm movement also caused the rattle to shake. The cognitive task for the infant is to learn what prior perceptual states (Figure 7) and what action(s) (Figure 8) cause this fortuitous result (Figure 9). That learning involves some change in the nervous_system that links the prior perceptual states and the generated actions together in what Piaget might call a schema.\nIn the figure below, the bold links represent the first perception flow, unbolded links the action flow, and dotted links the subsequent perception flow.\n\n\n\n\n\n\nflowchart TD\n  B[rattle] ===| visual_info | G(eyes)\n  C[ribbon] ===| visual_info | G\n  C[ribbon] ===| tactile_info | I(arm_r)\n  G ===| informs | N((nervous_system))\n  I ===| informs| N((nervous_system))\n  N ---| moves | I(arm_r)\n  I ---| moves | C[ribbon]\n  C ---| moves | B[rattle]\n  B -.-| auditory_info | K(ears)\n  K -.-| informs | N\n\n\n\n\nFigure 10",
-    "crumbs": [
-      "Resources",
-      "Unpacking causality"
-    ]
-  },
-  {
-    "objectID": "resources/causal-relations.html#your-thoughts",
-    "href": "resources/causal-relations.html#your-thoughts",
-    "title": "Unpacking causality",
-    "section": "Your thoughts",
-    "text": "Your thoughts\nDo these kind of causal flow diagrams help you see the complexity of the situation in a more tractable way?\nGilmore has been experimenting with them to help him see what is often hidden or glossed over in many accounts of behavior, psychological phenomena, and neural substrates. While these efforts seem to complicate things initially, they can reveal underlying processes more completely. More complete specification of information flows can lead to better, more useful models.\n\n\n\n\n\nflowchart LR\n  W[world] &lt;---&gt; B(body)\n  B &lt;---&gt; N((nervous_system))\n\n\n\n\n\n\nWould these diagrams make it easier to generate a hierarchical task analysis for the infant in the bassinet? What is the task? Is it different before the infant learns to move the rattle vs. afterward?",
-    "crumbs": [
-      "Resources",
-      "Unpacking causality"
-    ]
-  },
-  {
-    "objectID": "resources/causal-relations.html#afterword",
-    "href": "resources/causal-relations.html#afterword",
-    "title": "Unpacking causality",
-    "section": "Afterword",
-    "text": "Afterword\nGilmore finds it useful to be able to make reproducible box and arrow type diagrams. It’s one of many reasons he spends so much time working in Quarto.",
-    "crumbs": [
-      "Resources",
-      "Unpacking causality"
-    ]
-  },
-  {
-    "objectID": "resources/elkind-1961.html",
-    "href": "resources/elkind-1961.html",
-    "title": "Elkind 1961",
-    "section": "",
-    "text": "This page generates data visualizations related to the Elkind (1961) study. In the original paper, the data were presented in tabular form.",
-    "crumbs": [
-      "Resources",
-      "Elkind 1961"
-    ]
-  },
-  {
-    "objectID": "resources/elkind-1961.html#about",
-    "href": "resources/elkind-1961.html#about",
-    "title": "Elkind 1961",
-    "section": "",
-    "text": "This page generates data visualizations related to the Elkind (1961) study. In the original paper, the data were presented in tabular form.",
-    "crumbs": [
-      "Resources",
-      "Elkind 1961"
-    ]
-  },
-  {
-    "objectID": "resources/elkind-1961.html#setup",
-    "href": "resources/elkind-1961.html#setup",
-    "title": "Elkind 1961",
-    "section": "Setup",
-    "text": "Setup\n\n\nCode\nsuppressPackageStartupMessages(library(ggplot2))\nsuppressPackageStartupMessages(library(dplyr))",
-    "crumbs": [
-      "Resources",
-      "Elkind 1961"
-    ]
-  },
-  {
-    "objectID": "resources/elkind-1961.html#table-1",
-    "href": "resources/elkind-1961.html#table-1",
-    "title": "Elkind 1961",
-    "section": "Table 1",
-    "text": "Table 1\n\n\nCode\nage_yrs &lt;- c(5, 6, 7, 8, 9, 10, 11)\nquantity_type &lt;- c(\"mass\", \"weight\", \"volume\")\nage &lt;- rep(age_yrs, length(quantity_type))\nconservation_type &lt;- rep(quantity_type, each = length(age_yrs))\n\npct &lt;- c(19, 51, 70, 72, 86, 94, 92,\n         21, 52, 51, 44, 73, 89, 78,\n         0, 4, 0, 4, 4, 19, 25)\n\nconservation &lt;- data.frame(age = age, type = conservation_type, pct = pct)\n\n\n\n\nCode\nconservation |&gt;\n  ggplot() +\n  geom_point(aes(x = age, y = pct, color = type)) +\n  geom_line(aes(x = age, y = pct, color = type, group = type)) +\n  guides(color = guide_legend(\"Judgment type\")) +\n  ylim(0, 100)\n\n\n\n\n\n\n\n\nFigure 1: Data from Elkind (1961) Table 1 presented as a figure. The percentages indicated are the percent of \\(n\\)=25 children who met the criterion for showing conservation for the indicated property type.",
-    "crumbs": [
-      "Resources",
-      "Elkind 1961"
-    ]
-  },
-  {
-    "objectID": "resources/elkind-1961.html#table-2",
-    "href": "resources/elkind-1961.html#table-2",
-    "title": "Elkind 1961",
-    "section": "Table 2",
-    "text": "Table 2\n\n\nCode\nage_yrs &lt;- c(5, 6, 7, 8, 9, 10, 11)\nexplanation_type &lt;- c(\"romancing\", \"perceptual\", \"specific\", \"general\")\nage &lt;- rep(age_yrs, length(explanation_type))\nexplanation &lt;- rep(explanation_type, each = length(age_yrs))\n\npct &lt;- c(4, 3, 7, 7, 0, 1, 1,\n         85, 64, 53, 57, 36, 31, 33,\n         11, 33, 40, 36, 60, 51, 49,\n         0, 0, 0, 0, 4, 16, 18)\n\nexplanations &lt;- data.frame(age = age, type = explanation, pct = pct)\n\n\n\n\nCode\nexplanations |&gt;\n  ggplot() +\n  geom_point(aes(x = age, y = pct, color = type)) +\n  geom_line(aes(x = age, y = pct, color = type, group = type)) +\n  guides(color = guide_legend(\"Explanation type\")) +\n  ylim(0, 100)\n\n\n\n\n\n\n\n\nFigure 2: Data from Elkind (1961) Table 2 presented as a figure. The percentages indicated are the percent of \\(n\\)=25 children who provided explanations of the indicated type.",
-    "crumbs": [
-      "Resources",
-      "Elkind 1961"
-    ]
+    "text": "Code\n\n\n\n\nWe chose the following function to describe the expected pattern of habituation: \\(h^*_i(t) = \\beta^2\\)exp(-2(t-1)2) + _i^2$. Here, the parameters αi, βi, and δi are all constrained to be greater than or equal to zero, and so for ease of estimation they are indicated in a quadratic or squared form. This equation indicates that level of attention h∗i for each infant i varies with trial t according to a decreasing exponential function. h∗i is only one possible function that might be used although this function meets several criteria that plausible habituation functions should satisfy such as having a maximum, minimum, and smooth or monotonic transition across trials (Thomas & Gilmore, 2002). The indexing by i indicates that the parameters of this function are specific to each individual. The parameters are also relatively transparent to interpretation. β2 i represents the magnitude of change from the maximum to the minimum. Specifically, β2 i = h∗(1) − h∗(∞). δ2 i represents the rate of change or “slope” and reflects how quickly the infant’s habituation response declines over trials. The larger the value of δ2 i the more rapidly the infant habituates. In fact, when δ2 i is large a step-like function results. This avoids the need to propose two distinct functions to account for rapid vs. slow habituators (Cohen & Menten, 1981). Finally, α2 i represents the minimum or asymptotic level of attention."
   },
   {
     "objectID": "resources/lorenz-equation.html",
@@ -2214,7 +2221,7 @@
     "href": "slides/wk-01-intro.html#common-themes-2",
     "title": "Course Introduction",
     "section": "Common themes",
-    "text": "Common themes\n\nhow sensory input “is transformed, reduced, elaborated, stored, recovered and used”; animal umwelt (Mather)\nless vs. more introspection/deliberation; ““requires learning”; “isn’t a reflex”; “depends on internally generated brain dynamics”; “needs access to stored models and relationships”; “relies on spatial maps” (Ölveczky)\n“flexibility, contingency and freedom from immediacy” (Shadlen)"
+    "text": "Common themes\n\nhow sensory input “is transformed, reduced, elaborated, stored, recovered and used”; animal umwelt (Mather)\nless vs. more introspection/deliberation; “requires learning”; “isn’t a reflex”; “depends on internally generated brain dynamics”; “needs access to stored models and relationships”; “relies on spatial maps” (Ölveczky)\n“flexibility, contingency and freedom from immediacy” (Shadlen)"
   },
   {
     "objectID": "slides/wk-01-intro.html#common-themes-3",
@@ -2319,7 +2326,7 @@
     "href": "slides/wk-01-intro.html#what-do-statistics-model",
     "title": "Course Introduction",
     "section": "What do statistics model?",
-    "text": "What do statistics model?\n\nWhat does a correlation (r) mean?\n\n\n\nCode\nx &lt;- rnorm(n = 500, mean = 0, sd = 1)\ny &lt;- x + rnorm(n = 500, mean = 0, sd = 1)\ncor.test(x, y)\n\n\n\n    Pearson's product-moment correlation\n\ndata:  x and y\nt = 20.482, df = 498, p-value &lt; 2.2e-16\nalternative hypothesis: true correlation is not equal to 0\n95 percent confidence interval:\n 0.6255938 0.7211209\nsample estimates:\n      cor \n0.6761895"
+    "text": "What do statistics model?\n\nWhat does a correlation (r) mean?\n\n\n\nCode\nx &lt;- rnorm(n = 500, mean = 0, sd = 1)\ny &lt;- x + rnorm(n = 500, mean = 0, sd = 1)\ncor.test(x, y)\n\n\n\n    Pearson's product-moment correlation\n\ndata:  x and y\nt = 18.901, df = 498, p-value &lt; 2.2e-16\nalternative hypothesis: true correlation is not equal to 0\n95 percent confidence interval:\n 0.5921847 0.6946347\nsample estimates:\n      cor \n0.6463129"
   },
   {
     "objectID": "slides/wk-01-intro.html#what-do-statistics-model-1",
@@ -2473,7 +2480,7 @@
     "href": "slides/wk-01-intro.html#about",
     "title": "Course Introduction",
     "section": "About",
-    "text": "About\nThis talk was produced using Quarto, using the RStudio Integrated Development Environment (IDE), version 2025.5.1.513.\nThe source files are in R and R Markdown, then rendered to HTML using the revealJS framework. The HTML slides are hosted in a GitHub repo and served by GitHub pages: https://psu-psychology.github.io/psy-548-fall/"
+    "text": "About\nThis talk was produced using Quarto, using the RStudio Integrated Development Environment (IDE), version 2026.11.0.203.\nThe source files are in R and R Markdown, then rendered to HTML using the revealJS framework. The HTML slides are hosted in a GitHub repo and served by GitHub pages: https://psu-psychology.github.io/psy-548-2027-spring/"
   },
   {
     "objectID": "slides/wk-01-intro.html#references",

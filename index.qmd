@@ -1,5 +1,6 @@
 ---
-title: "Cognitive Development • Fall 2025"
+title: "Cognitive Development"
+subtitle: "Spring 2027 • Mon 9-12"
 format: html
 ---
 
@@ -29,7 +30,7 @@ Siegler, R.S. & Alibali, M.W. (2020), *Children's Thinking (5th ed.)*, Pearson: 
 ::: {.column width=5%}
 :::
 ::: {.column width=35%}
-![]()
+![](include/img/siegler-alibali-2020.jpg)
 :::
 ::::
 
