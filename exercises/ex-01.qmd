@@ -1,0 +1,77 @@
+---
+title: "Exercise 01"
+subtitle: "Modeling a task"
+---
+
+## Objective
+
+In this exercise, you will work alone or with a partner to conduct a hierarchical task analysis of the sort described by @Ritter2014-eq. You will then trade your analyses with another person or team and have them critique your task model while you critique theirs.
+
+## Skim @Ritter2014-eq (5-15 min)
+
+If you haven't read the paper, take a few minutes to skim it to get the general approach.
+
+## Task model development (25 min)
+
+1. Pick a task you know well, ideally one you use in your research.
+
+2. Describe what information is required to perform it.
+
+In 1-2 sentences, describe the circumstances in which the task is performed and by whom in a short summary.
+
+Then in a few short sentences or phrases describe each of the following:
+
+- What are the *inputs*? 
+- What does the system store (its *state*)?
+- What is the *update rule*? What are the rules by which input and stored state combine?
+- What are the *outputs*? 
+- What ev would falsify the model?
+
+For extra fun, flesh out your task model by doing one or both of the following:
+
+- Drawing a box and arrow diagram of how information flows.
+- Write a pseudocode description of the task.
+
+::: {.callout-note}
+## Pseudocode example
+
+Pseudocode is a computer programming language type of description of the steps
+that a person might use to solve some information processing problem.
+
+Here's a silly example:
+
+`IF (bear is in view) THEN`
+ `[scream AND run(toward shelter)] OR`
+  `[pray(to your creator)] OR`
+  `stand_tall AND raise(arms)`
+:::
+
+::: {.callout-note}
+### Use Google docs
+
+I strongly recommend that you use a Google doc for this work. 
+It makes it easy to share with your peer reviewers and with me, and we don't need to print anything out.
+
+You can generate box and line/arrow drawings using the *Insert/Drawing* menu item.
+
+Share the document so that your peer reviewers and I have *Commenting* privileges.
+:::
+
+## Model critique (15 min)
+
+Share your task model with another person or team in class (with *Commenting* privileges). They will share theirs with you.
+
+1. Read the model, examine the box and arrow diagram, and pseudocode (if provided).
+
+2. Use the *Add comments* feature to add commentary to the model. Try to comment on the task summary and on each of the sub-components. Asking questions about the author(s) choices is one way to comment that 
+
+When you are finished with your critique, inform the original author(s).
+
+## Peer discussion (5 min)
+
+Discuss the critiques with your reviewers.
+
+## Group discussion (15 min)
+
+We'll reconvene as a group to evaluate our results.
+

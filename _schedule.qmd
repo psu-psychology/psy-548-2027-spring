@@ -3,7 +3,7 @@
 
 Please try to retrieve readings from the library, using the citation and links in the schedule below. Doing so gives the library a more accurate count of article and book usage, and that helps in negotiations with publishers.
 
-Some readings will not be readily available. I am working my way through the reading list to make PDFs of these available via Canvas. So, please bear with me. The Canvas folder is [here](https://psu.instructure.com/courses/2416683/files/folder/pdf).
+Some readings will not be readily available. I am working my way through the reading list to make PDFs of these available via Canvas. So, please bear with me. The Canvas folder is [here]().
 :::
 
 ::: {.callout-note}
@@ -24,26 +24,34 @@ For Spring 2027, I have also made significant use of Claude [@claude-ai].
 
 #### Resources
 
-- *General Readings*: @Siegler2021-py Chapters 1 & 3; @Bayne2019-ot; @Simmering2010-ba; @Ritter2014-eq Chapter 11
+- *Read*: @Siegler2021-py Chapters 1 & 3; @Simmering2010-ba 
+- *Recommended*:
+  - @Bayne2019-ot; @Newell1973-ic; @Ritter2014-eq Chapter 11
 - *Slides*: | [html](slides/wk-01-intro.qmd) |
+
+#### Activity
+
+- Work through [Exercise 01](exercises/ex-01.qmd)
 
 #### Assignment
 
-- Complete presentation preference [survey](https://forms.gle/ZDg45gjWQhjfjT669). (Sign-in with your PSU access ID, e.g., rog1).
+- Complete presentation/discussant preference [survey](https://forms.gle/APLUfPEb7MArtfedA). (Sign-in with your PSU access ID, e.g., rog1).
 
 ## Week 02
 
-*What develops and how?*
+*What develops, when, and how?*
 
 ### Mon, January 18, 2027
 
 #### Resources
 
+- *Read*: 
 - *Slides*: | [html](slides/wk-02.qmd) | 
-- *Read*:
-- *Activity*:
-  - [Jupyter notebook](https://colab.research.google.com/drive/1GkQjRmqLfKhe9nAUwe-LBNaMBVky7q6n?usp=sharing) on developmental milestone batteries, @claude-ai.
-  - Begin heart rate data collection
+
+#### *Activity*:
+
+- Work through [Jupyter notebook](https://colab.research.google.com/drive/1GkQjRmqLfKhe9nAUwe-LBNaMBVky7q6n?usp=sharing) on developmental milestone batteries, @claude-ai.
+<!-- - Begin heart rate data collection -->
 
 ## Week 03
 
@@ -54,11 +62,20 @@ For Spring 2027, I have also made significant use of Claude [@claude-ai].
 #### Resources
 
 - *Slides*: | [html](slides/wk-03.qmd) | 
-- *Read*: @Stiles2015-kh; @Johnson2010-kh
-- *Activity*:
-  - Input/processing/output pathway
-  - Continue/finish heart rate data collection
-  - [Jupyter notebook] on stability in measures, @claude-ai.
+- *Read*: @Stiles2015-kh; @Johnson2010-kh; @Blumberg2023-ce
+
+#### Activity
+
+::: {.callout-warning}
+## Under construction
+
+This activity is still under development.
+
+:::
+
+<!--   - Input/processing/output pathway -->
+<!--   - Continue/finish heart rate data collection -->
+<!--   - [Jupyter notebook] on stability in measures, @claude-ai. -->
 
 ## Week 04
 
@@ -68,8 +85,17 @@ For Spring 2027, I have also made significant use of Claude [@claude-ai].
 
 #### Resources
 
+- *Read*: @Siegler2021-py Chapter 2; @Piaget1952-dm Chapter III | [pdf on Canvas]() | ; @Newcombe2013-qy
 - *Slides*: | [html](slides/wk-02-piaget.qmd) | 
-- *General Readings*: @Siegler2021-py Chapter 2; @Piaget1952-dm Chapter III | [pdf on Canvas](https://psu.instructure.com/courses/2416683/files/folder/pdf?preview=180988843) | ; @Newcombe2013-qy
+
+#### Activity
+
+::: {.callout-warning}
+## Under construction
+
+This activity is still under development.
+
+:::
 
 ## Week 05
 
@@ -103,9 +129,9 @@ For Spring 2027, I have also made significant use of Claude [@claude-ai].
 
 #### Resources
 
-- *Student Presentation K*: Imitation in cultural learning (*Presenter*: TBD; *Discussant*: TBD)
+- *Student Presentation C*: Imitation in cultural learning (*Presenter*: TBD; *Discussant*: TBD)
   - *Read*: @Legare2015-im; @Herrmann2013-rb; @Lyons2007-ng
-- *Student Presentation L*: Gesture (*Presenter*: TBD; *Discusant*: TBD)
+- *Student Presentation D*: Gesture (*Presenter*: TBD; *Discusant*: TBD)
   - *Read*: @Novack2015-kl; @Wakefield2018-tq
 
 ## Week 08
@@ -116,9 +142,12 @@ For Spring 2027, I have also made significant use of Claude [@claude-ai].
 
 #### Resources
 
-- *Read*:
-- *Explore*:
-  - [Jupyter notebook](https://colab.research.google.com/drive/1QK7AyqyXRLvx4YzKnBmVrj8WRAlbuDLj?usp=sharing) on modeling infant habituation, @claude-ai.
+- *Read*: @Siegler2021-py Chapter 5
+- *Slides*: | [html]() | 
+
+#### Activity
+
+- Work through the [Jupyter notebook](https://colab.research.google.com/drive/1QK7AyqyXRLvx4YzKnBmVrj8WRAlbuDLj?usp=sharing) on modeling infant habituation, @claude-ai.
 
 ## Spring Break
 
@@ -132,21 +161,32 @@ For Spring 2027, I have also made significant use of Claude [@claude-ai].
 
 #### Resources
  
-- *Read*:
-- *Activity*
-  - Explore [Wordbank](https://wordbank.stanford.edu)
-  - Explore public data on [TalkBank](https://talkbank.org/childes/)
+- *Read*: @Siegler2021-py Chapter 6
+- *Slides*: | [html]() | 
+
+### Activity
+
+::: {.callout-warning}
+## Under construction
+
+This activity is still under development.
+
+:::
+
+  <!-- - Explore [Wordbank](https://wordbank.stanford.edu) -->
+  <!-- - Explore public data on [TalkBank](https://talkbank.org/childes/) -->
 
 ## Week 10
 
-*Conceptual development*
+*Memory and Conceptual development*
 
 ### Mon, March 22, 2027
 
 #### Resources
 
-- *General Readings*: @Siegler2021-py Chapter 8; @Mandler1992-vb
-- *Student Presentation N*: Naive psychology (*Presenter*: TBD; *Discussant*: TBD)
+- *Read*: @Siegler2021-py Chapter 7; @Siegler2021-py Chapter 8; @Mandler1992-vb
+- *Slides*: | [html]() | 
+- *Student Presentation E*: Naive psychology (*Presenter*: TBD; *Discussant*: TBD)
   - *Read*: @Onishi2005-co; @Wellman2012-ny; @Ding2015-bp
 
 ## Week 11
@@ -157,7 +197,17 @@ For Spring 2027, I have also made significant use of Claude [@claude-ai].
 
 #### Resources
 
-- *Read*:
+- *Read*: @Siegler2021-py Chapter 9; @Siegler1976-aa
+- *Slides*: | [html]() | 
+
+### Activity
+
+::: {.callout-warning}
+## Under construction
+
+This activity is still under development.
+
+:::
 
 ## Week 12
 
@@ -170,6 +220,15 @@ For Spring 2027, I have also made significant use of Claude [@claude-ai].
 - *General Readings*: @Spelke2007-ts; @Spencer2009-jo; @Spelke2009-xx; @Landau2009-jl; @Spencer2009-xu
 - *Slides*: | [html](slides/wk-04-core-knowl-dev-sys.qmd) |
 
+### Activity
+
+::: {.callout-warning}
+## Under construction
+
+This activity is still under development.
+
+:::
+
 ## Week 13
 
 *Nativism and Core Knowledge: Deep dive*
@@ -178,17 +237,10 @@ For Spring 2027, I have also made significant use of Claude [@claude-ai].
 
 #### Resources
 
-- *Student Presentation C*: How does changing the task inform on the underlying construct(s) about physical knowledge? (*Presenter*: TBD; *Discussant*: TBD)
+- *Student Presentation F*: How does changing the task inform on the underlying construct(s) about physical knowledge? (*Presenter*: TBD; *Discussant*: TBD)
   - *Read*: @Spelke1992-re; @Hood2000-yd; @Keen2003-vj
-- *Student Presentation D*: Rich interpretation of group differences in infant looking-time paradigms: How rich is dangerous? Necessary? Productive? (*Presenter*: TBD; *Discussant*: TBD)
+- *Student Presentation G*: Rich interpretation of group differences in infant looking-time paradigms: How rich is dangerous? Necessary? Productive? (*Presenter*: TBD; *Discussant*: TBD)
   - *Read*: @Aslin2007-yt; @Paulus2022-fg; @Stahl2022-fy; @Haith1998-vu
-
-<!-- - Constructivism & its variants -->
-<!--   - *General Readings*: @Newcombe2011-wd; @Mareschal2011-fw; @Spencer2011-fp; @Newcombe2011-pn -->
-<!--   - *Slides*: | [html](slides/wk-06-constructivism.qmd) | -->
-<!-- - Constructivism: Deep dive -->
-<!--   - *Student Presentation E*: How do developmental disorders inform our understanding of cognitive development? (*Presenter*: TBD; *Discussant*: TBD) -->
-<!--     - *Read*: @Karmiloff-Smith1998-be; @Karmiloff-Smith2009-zs -->
 
 ## Week 14
 
@@ -198,10 +250,19 @@ For Spring 2027, I have also made significant use of Claude [@claude-ai].
 
 #### Resources
 
-- *General Readings*: @Thelen2003-tt; @Perone2017-qb OR @Thelen2007-df
+- *Read*: @Thelen2003-tt; @Perone2017-qb OR @Thelen2007-df
 - *Supplemental*: [Lorenz System](resources/lorenz-equation.qmd)
 - *Slides*: | [html](slides/wk-08-dynamic-systems.qmd) | 
-    
+
+### Activity
+
+::: {.callout-warning}
+## Under construction
+
+This activity is still under development.
+
+:::
+
 ## Week 15
 
 *Emergentism & dynamic systems: Deep dive*
@@ -210,8 +271,8 @@ For Spring 2027, I have also made significant use of Claude [@claude-ai].
 
 #### Resources
 
-- *Student Presentation G*: A connectionist model to explain why infants seem so smart
+- *Student Presentation H*: A connectionist model to explain why infants seem so smart
   - *Read*: @Munakata1997-zx (*Presenter*: TBD; *Discussant*: 
 TBD)
-- *Student Presentation H*: Emergentism and variants of the A-not-B task
+- *Student Presentation I*: Emergentism and variants of the A-not-B task
   - *Read*: @Smith1999-xz (*Presenter*: TBD; *Discussant*: TBD)
