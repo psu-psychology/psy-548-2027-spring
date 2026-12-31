@@ -76,16 +76,18 @@ For Spring 2027, I have also made significant use of Claude [@claude-ai].
 
 #### Activity
 
-- Work through [Jupyter notebook](https://colab.research.google.com/drive/13AQwTfZC8Ea2kKXxfLAqTu8J28KKMl9d#scrollTo=c25) on stability in measurement, including psychophysiological measures, @claude-ai.
+- Work through [Jupyter notebook](https://colab.research.google.com/github/psu-psychology/psy-548-2027-spring/blob/main/notebooks/stability_activity.ipynb#copy=true) on stability in measurement, including psychophysiological measures, @claude-ai.
 
 ## Week 05
 
 *Piaget*
 
+### Mon, February 8, 2027
+
 #### Resources
 
 - *Read*: @Siegler2021-py Chapter 2; @Piaget1952-dm Chapter III | [pdf on Canvas]() | ; @Newcombe2013-qy
-- *Slides*: | [html](slides/wk-02-piaget.qmd) | 
+- *Slides*: | [html](slides/wk-05-piaget.qmd) | 
 
 #### Activity
 
@@ -96,11 +98,11 @@ This activity is still under development.
 
 :::
 
-### Mon, February 8, 2027
-  
 ## Week 06
 
 *Piaget: Deep dive*
+
+### Mon, February 15, 2027
 
 #### Resources
 
@@ -108,8 +110,6 @@ This activity is still under development.
   - *Read*: @Elkind1961-ns; @Gelman1972-we
 - *Student presentation B*: When does object permanence emerge? (*Presenter*: TBD; *Discussant*: TBD)
   - *Read*: @Baillargeon1985-vl; @Baillargeon2008-gz
-
-### Mon, February 15, 2027
 
 ## Week 07
 
@@ -152,6 +152,8 @@ This activity is still under development.
 
 *Perceptual development*
 
+### Mon, March 15, 2027
+
 #### Resources
 
 - *Read*: 
@@ -161,13 +163,11 @@ This activity is still under development.
 
 #### Activity
 
-- Work through the [Jupyter notebook](https://colab.research.google.com/drive/1QK7AyqyXRLvx4YzKnBmVrj8WRAlbuDLj?usp=sharing) on modeling infant habituation, @claude-ai.
-
-### Mon, March 15, 2027
-
-*Language development*
+- Work through the [Jupyter notebook](https://colab.research.google.com/github/psu-psychology/psy-548-2027-spring/blob/main/notebooks/looking_time_model.ipynb#copy=true) on modeling infant habituation, @claude-ai.
 
 ## Week 10
+
+*Language development*
 
 ### Mon, March 22, 2027
 
@@ -178,9 +178,7 @@ This activity is still under development.
 
 ### Activity
 
-- Tentative ideas
-  - Explore [Wordbank](https://wordbank.stanford.edu)
-  - Explore public data on [TalkBank](https://talkbank.org/childes/)
+- Work through [Jupyter notebook](https://colab.research.google.com/github/psu-psychology/psy-548-2027-spring/blob/main/notebooks/early_words.ipynb#copy=true), @claude-ai.
 
 ::: {.callout-warning}
 ## Under construction
@@ -198,8 +196,8 @@ This activity is still under development.
 #### Resources
 
 - *Read*: 
-  - *Required*: @Siegler2021-py Chapter 7; @Siegler2021-py Chapter 8 
-  - *Recommended*: @Mandler1992-vb
+  - *Required*: @Siegler2021-py Chapter 8 
+  - *Optional*: @Mandler1992-vb; @Siegler2021-py Chapter 7
 - *Slides*: | [html]() | 
 - *Student Presentation E*: Naive psychology (*Presenter*: TBD; *Discussant*: TBD)
   - *Read*: @Onishi2005-co; @Wellman2012-ny; @Ding2015-bp
