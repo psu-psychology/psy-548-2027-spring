@@ -18,15 +18,15 @@ For Spring 2027, I have also made significant use of Claude [@claude-ai].
 ## Week 01
 
 *Introduction to the course* \
-*The cognitive sensibility*
+*A cognitive sensibility*
 
 ### Mon, January 11, 2027
 
 #### Resources
 
-- *Read*: @Siegler2021-py Chapters 1 & 3; @Simmering2010-ba 
-- *Recommended*:
-  - @Bayne2019-ot; @Newell1973-ic; @Ritter2014-eq Chapter 11
+- *Read*: 
+  - *Required*: @Siegler2021-py Chapters 1 & 3; @Simmering2010-ba 
+  - *Recommended*: @Bayne2019-ot; @Newell1973-ic; @Ritter2014-eq Chapter 11
 - *Slides*: | [html](slides/wk-01-intro.qmd) |
 
 #### Activity
@@ -39,19 +39,23 @@ For Spring 2027, I have also made significant use of Claude [@claude-ai].
 
 ## Week 02
 
-*What develops, when, and how?*
+<!-- *What develops, when, and how?* -->
 
 ### Mon, January 18, 2027
 
-#### Resources
+**NO CLASS • Martin Luther King, Jr. Holiday**
 
-- *Read*: 
-- *Slides*: | [html](slides/wk-02.qmd) | 
+<!-- #### Resources -->
 
-#### *Activity*:
+<!-- - *Read*:  -->
+<!--   - *Required* @Wohlwill1970-lp; @Adolph2011-hb; @Cao2025-of; @Bornstein2017-hx -->
+<!--   - *Recommended*: @Breit2024-xo (abstract and Figure 2, at least) -->
+<!-- - *Slides*: | [html](slides/wk-02.qmd) |  -->
 
-- Work through [Jupyter notebook](https://colab.research.google.com/drive/1GkQjRmqLfKhe9nAUwe-LBNaMBVky7q6n?usp=sharing) on developmental milestone batteries, @claude-ai.
-<!-- - Begin heart rate data collection -->
+<!-- #### *Activity*: -->
+
+<!-- - Work through [Jupyter notebook](https://colab.research.google.com/drive/1GkQjRmqLfKhe9nAUwe-LBNaMBVky7q6n?usp=sharing) on developmental milestone batteries, @claude-ai. -->
+<!-- <!-- - Begin heart rate data collection -->
 
 ## Week 03
 
@@ -61,10 +65,16 @@ For Spring 2027, I have also made significant use of Claude [@claude-ai].
 
 #### Resources
 
-- *Slides*: | [html](slides/wk-03.qmd) | 
-- *Read*: @Stiles2015-kh; @Johnson2010-kh; @Blumberg2023-ce
+- *Read*: 
+  - *Required*: @Johnson2010-kh; @Blumberg2023-ce
+  - *Recommended*: @Stiles2015-kh
+- *Slides*: | [html]() | 
 
 #### Activity
+
+<!--   - Input/processing/output pathway -->
+<!--   - Continue/finish heart rate data collection -->
+<!--   - [Jupyter notebook] on stability in measures, @claude-ai. -->
 
 ::: {.callout-warning}
 ## Under construction
@@ -72,10 +82,6 @@ For Spring 2027, I have also made significant use of Claude [@claude-ai].
 This activity is still under development.
 
 :::
-
-<!--   - Input/processing/output pathway -->
-<!--   - Continue/finish heart rate data collection -->
-<!--   - [Jupyter notebook] on stability in measures, @claude-ai. -->
 
 ## Week 04
 
@@ -120,6 +126,15 @@ This activity is still under development.
 
 - *Read*: @Siegler2021-py Chapter 4; @Tomasello2016-rx 
 - *Slides*: | [html](slides/wk-11-sociocultural.qmd) | 
+
+### Activity
+
+::: {.callout-warning}
+## Under construction
+
+This activity is still under development.
+
+:::
 
 ## Week 07
 
@@ -166,15 +181,15 @@ This activity is still under development.
 
 ### Activity
 
+  <!-- - Explore [Wordbank](https://wordbank.stanford.edu) -->
+  <!-- - Explore public data on [TalkBank](https://talkbank.org/childes/) -->
+
 ::: {.callout-warning}
 ## Under construction
 
 This activity is still under development.
 
 :::
-
-  <!-- - Explore [Wordbank](https://wordbank.stanford.edu) -->
-  <!-- - Explore public data on [TalkBank](https://talkbank.org/childes/) -->
 
 ## Week 10
 
@@ -184,10 +199,21 @@ This activity is still under development.
 
 #### Resources
 
-- *Read*: @Siegler2021-py Chapter 7; @Siegler2021-py Chapter 8; @Mandler1992-vb
+- *Read*: 
+  - *Required*: @Siegler2021-py Chapter 7; @Siegler2021-py Chapter 8 
+  - *Recommended*: @Mandler1992-vb
 - *Slides*: | [html]() | 
 - *Student Presentation E*: Naive psychology (*Presenter*: TBD; *Discussant*: TBD)
   - *Read*: @Onishi2005-co; @Wellman2012-ny; @Ding2015-bp
+  
+#### Activity
+
+::: {.callout-warning}
+## Under construction
+
+This activity is still under development.
+
+:::
 
 ## Week 11
 
@@ -217,7 +243,9 @@ This activity is still under development.
 
 #### Resources
 
-- *General Readings*: @Spelke2007-ts; @Spencer2009-jo; @Spelke2009-xx; @Landau2009-jl; @Spencer2009-xu
+- *General Readings*: 
+  - *Required*: @Spelke2007-ts; @Spencer2009-jo
+  - *Recommended*: @Spelke2009-xx; @Landau2009-jl; @Spencer2009-xu
 - *Slides*: | [html](slides/wk-04-core-knowl-dev-sys.qmd) |
 
 ### Activity
@@ -250,7 +278,9 @@ This activity is still under development.
 
 #### Resources
 
-- *Read*: @Thelen2003-tt; @Perone2017-qb OR @Thelen2007-df
+- *Read*: 
+  - *Required*: @Thelen2003-tt
+  - *Recommended*: @Perone2017-qb; @Thelen2007-df
 - *Supplemental*: [Lorenz System](resources/lorenz-equation.qmd)
 - *Slides*: | [html](slides/wk-08-dynamic-systems.qmd) | 
 

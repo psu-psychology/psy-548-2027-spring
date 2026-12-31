@@ -1449,7 +1449,7 @@
     "href": "schedule.html#week-01",
     "title": "Schedule",
     "section": "Week 01",
-    "text": "Week 01\nIntroduction to the course\nThe cognitive sensibility\n\nMon, January 11, 2027\n\nResources\n\nRead: R. Siegler & Alibali (2021) Chapters 1 & 3; Simmering, Triesch, Deák, & Spencer (2010)\nRecommended:\n\nBayne et al. (2019); Newell (1973); Ritter, Baxter, & Churchill (2014) Chapter 11\n\nSlides: | html |\n\n\n\nActivity\n\nWork through Exercise 01\n\n\n\nAssignment\n\nComplete presentation/discussant preference survey. (Sign-in with your PSU access ID, e.g., rog1).",
+    "text": "Week 01\nIntroduction to the course\nA cognitive sensibility\n\nMon, January 11, 2027\n\nResources\n\nRead:\n\nRequired: R. Siegler & Alibali (2021) Chapters 1 & 3; Simmering, Triesch, Deák, & Spencer (2010)\nRecommended: Bayne et al. (2019); Newell (1973); Ritter, Baxter, & Churchill (2014) Chapter 11\n\nSlides: | html |\n\n\n\nActivity\n\nWork through Exercise 01\n\n\n\nAssignment\n\nComplete presentation/discussant preference survey. (Sign-in with your PSU access ID, e.g., rog1).",
     "crumbs": [
       "Schedule"
     ]
@@ -1459,7 +1459,7 @@
     "href": "schedule.html#week-02",
     "title": "Schedule",
     "section": "Week 02",
-    "text": "Week 02\nWhat develops, when, and how?\n\nMon, January 18, 2027\n\nResources\n\nRead:\nSlides: | html |\n\n\n\nActivity:\n\nWork through Jupyter notebook on developmental milestone batteries, Anthropic (2026).",
+    "text": "Week 02\n\n\nMon, January 18, 2027\nNO CLASS • Martin Luther King, Jr. Holiday",
     "crumbs": [
       "Schedule"
     ]
@@ -1469,7 +1469,7 @@
     "href": "schedule.html#week-03",
     "title": "Schedule",
     "section": "Week 03",
-    "text": "Week 03\nBrain and cognitive development\n\nMon, January 25, 2027\n\nResources\n\nSlides: | html |\nRead: Stiles, Brown, Haist, & Jernigan (2015); Johnson (2010); Blumberg & Adolph (2023)\n\n\n\nActivity\n\n\n\n\n\n\nWarningUnder construction\n\n\n\nThis activity is still under development.",
+    "text": "Week 03\nBrain and cognitive development\n\nMon, January 25, 2027\n\nResources\n\nRead:\n\nRequired: Johnson (2010); Blumberg & Adolph (2023)\nRecommended: Stiles, Brown, Haist, & Jernigan (2015)\n\nSlides: | html |\n\n\n\nActivity\n\n\n\n\n\n\n\n\n\nWarningUnder construction\n\n\n\nThis activity is still under development.",
     "crumbs": [
       "Schedule"
     ]
@@ -1499,7 +1499,7 @@
     "href": "schedule.html#week-06",
     "title": "Schedule",
     "section": "Week 06",
-    "text": "Week 06\nSociocultural development\n\nMon, February 15, 2027\n\nResources\n\nRead: R. Siegler & Alibali (2021) Chapter 4; Tomasello (2016)\nSlides: | html |",
+    "text": "Week 06\nSociocultural development\n\nMon, February 15, 2027\n\nResources\n\nRead: R. Siegler & Alibali (2021) Chapter 4; Tomasello (2016)\nSlides: | html |\n\n\n\n\nActivity\n\n\n\n\n\n\nWarningUnder construction\n\n\n\nThis activity is still under development.",
     "crumbs": [
       "Schedule"
     ]
@@ -1519,7 +1519,7 @@
     "href": "schedule.html#week-08",
     "title": "Schedule",
     "section": "Week 08",
-    "text": "Week 08\n\nMonday, March 1, 2027\nPerceptual development\n\nResources\n\nRead: R. Siegler & Alibali (2021) Chapter 5\nSlides: | html |\nExplore:\n\nJupyter notebook on modeling infant habituation, Anthropic (2026).\n\n\n\n\n\nActivity\n\n\n\n\n\n\nWarningUnder construction\n\n\n\nThis activity is still under development.",
+    "text": "Week 08\n\nMonday, March 1, 2027\nPerceptual development\n\nResources\n\nRead: R. Siegler & Alibali (2021) Chapter 5\nSlides: | html |\n\n\n\nActivity\n\nWork through the Jupyter notebook on modeling infant habituation, Anthropic (2026).",
     "crumbs": [
       "Schedule"
     ]
@@ -1539,7 +1539,7 @@
     "href": "schedule.html#week-09",
     "title": "Schedule",
     "section": "Week 09",
-    "text": "Week 09\nLanguage development\n\nMon, March 15, 2027\n\nResources\n\nRead: R. Siegler & Alibali (2021) Chapter 6\nSlides: | html |\n\n\n\n\nActivity\n\n\n\n\n\n\nWarningUnder construction\n\n\n\nThis activity is still under development.",
+    "text": "Week 09\nLanguage development\n\nMon, March 15, 2027\n\nResources\n\nRead: R. Siegler & Alibali (2021) Chapter 6\nSlides: | html |\n\n\n\n\nActivity\n \n\n\n\n\n\n\nWarningUnder construction\n\n\n\nThis activity is still under development.",
     "crumbs": [
       "Schedule"
     ]
@@ -1549,7 +1549,7 @@
     "href": "schedule.html#week-10",
     "title": "Schedule",
     "section": "Week 10",
-    "text": "Week 10\nMemory and Conceptual development\n\nMon, March 22, 2027\n\nResources\n\nRead: R. Siegler & Alibali (2021) Chapter 7; R. Siegler & Alibali (2021) Chapter 8; Mandler (1992)\nSlides: | html |\nStudent Presentation E: Naive psychology (Presenter: TBD; Discussant: TBD)\n\nRead: Onishi & Baillargeon (2005); Wellman (2012); Ding, Wellman, Wang, Fu, & Lee (2015)",
+    "text": "Week 10\nMemory and Conceptual development\n\nMon, March 22, 2027\n\nResources\n\nRead:\n\nRequired: R. Siegler & Alibali (2021) Chapter 7; R. Siegler & Alibali (2021) Chapter 8\nRecommended: Mandler (1992)\n\nSlides: | html |\nStudent Presentation E: Naive psychology (Presenter: TBD; Discussant: TBD)\n\nRead: Onishi & Baillargeon (2005); Wellman (2012); Ding, Wellman, Wang, Fu, & Lee (2015)\n\n\n\n\nActivity\n\n\n\n\n\n\nWarningUnder construction\n\n\n\nThis activity is still under development.",
     "crumbs": [
       "Schedule"
     ]
@@ -1569,7 +1569,7 @@
     "href": "schedule.html#week-12",
     "title": "Schedule",
     "section": "Week 12",
-    "text": "Week 12\nNativism, core knowlege, and its discontents\n\nMon, April 5, 2027\n\nResources\n\nGeneral Readings: Spelke & Kinzler (2007); Spencer, Blumberg, et al. (2009); Spelke & Kinzler (2009); Landau (2009); Spencer, Samuelson, et al. (2009)\nSlides: | html |\n\n\n\n\nActivity\n\n\n\n\n\n\nWarningUnder construction\n\n\n\nThis activity is still under development.",
+    "text": "Week 12\nNativism, core knowlege, and its discontents\n\nMon, April 5, 2027\n\nResources\n\nGeneral Readings:\n\nRequired: Spelke & Kinzler (2007); Spencer, Blumberg, et al. (2009)\nRecommended: Spelke & Kinzler (2009); Landau (2009); Spencer, Samuelson, et al. (2009)\n\nSlides: | html |\n\n\n\n\nActivity\n\n\n\n\n\n\nWarningUnder construction\n\n\n\nThis activity is still under development.",
     "crumbs": [
       "Schedule"
     ]
@@ -1589,7 +1589,7 @@
     "href": "schedule.html#week-14",
     "title": "Schedule",
     "section": "Week 14",
-    "text": "Week 14\nEmergentism & dynamic systems\n\nMon, April 19, 2027\n\nResources\n\nRead: Thelen & Bates (2003); Perone & Simmering (2017) OR Thelen & Smith (2007)\nSupplemental: Lorenz System\nSlides: | html |\n\n\n\n\nActivity\n\n\n\n\n\n\nWarningUnder construction\n\n\n\nThis activity is still under development.",
+    "text": "Week 14\nEmergentism & dynamic systems\n\nMon, April 19, 2027\n\nResources\n\nRead:\n\nRequired: Thelen & Bates (2003)\nRecommended: Perone & Simmering (2017); Thelen & Smith (2007)\n\nSupplemental: Lorenz System\nSlides: | html |\n\n\n\n\nActivity\n\n\n\n\n\n\nWarningUnder construction\n\n\n\nThis activity is still under development.",
     "crumbs": [
       "Schedule"
     ]
@@ -3897,21 +3897,21 @@
     "href": "psy-548-cognitive-development-2027-spring.html#week-01",
     "title": "Cognitive Development",
     "section": "Week 01",
-    "text": "Week 01\nIntroduction to the course\nThe cognitive sensibility\n\nMon, January 11, 2027\n\nResources\n\nRead: R. Siegler & Alibali (2021) Chapters 1 & 3; Simmering, Triesch, Deák, & Spencer (2010)\nRecommended:\n\nBayne et al. (2019); Newell (1973); Ritter, Baxter, & Churchill (2014) Chapter 11\n\nSlides: | html |\n\n\n\nActivity\n\nActivity\n\n\n\nAssignment\n\nComplete presentation/discussant preference survey. (Sign-in with your PSU access ID, e.g., rog1)."
+    "text": "Week 01\nIntroduction to the course\nA cognitive sensibility\n\nMon, January 11, 2027\n\nResources\n\nRead:\n\nRequired: R. Siegler & Alibali (2021) Chapters 1 & 3; Simmering, Triesch, Deák, & Spencer (2010)\nRecommended: Bayne et al. (2019); Newell (1973); Ritter, Baxter, & Churchill (2014) Chapter 11\n\nSlides: | html |\n\n\n\nActivity\n\nWork through Exercise 01\n\n\n\nAssignment\n\nComplete presentation/discussant preference survey. (Sign-in with your PSU access ID, e.g., rog1)."
   },
   {
     "objectID": "psy-548-cognitive-development-2027-spring.html#week-02",
     "href": "psy-548-cognitive-development-2027-spring.html#week-02",
     "title": "Cognitive Development",
     "section": "Week 02",
-    "text": "Week 02\nWhat develops and how?\n\nMon, January 18, 2027\n\nResources\n\nRead:\nSlides: | html |\n\n\n\nActivity:\n\nJupyter notebook on developmental milestone batteries, Anthropic (2026).\nBegin heart rate data collection"
+    "text": "Week 02\n\n\nMon, January 18, 2027\nNO CLASS, Martin Luther King, Jr. Holiday\n\n\n\n\n\n\n\n\n–&gt;"
   },
   {
     "objectID": "psy-548-cognitive-development-2027-spring.html#week-03",
     "href": "psy-548-cognitive-development-2027-spring.html#week-03",
     "title": "Cognitive Development",
     "section": "Week 03",
-    "text": "Week 03\nBrain and cognitive development\n\nMon, January 25, 2027\n\nResources\n\nSlides: | html |\nRead: Stiles, Brown, Haist, & Jernigan (2015); Johnson (2010); Blumberg & Adolph (2023)\n\n\n\nActivity\n\n\n\n\n\n\nWarningUnder construction\n\n\n\nThis activity is still under development."
+    "text": "Week 03\nBrain and cognitive development\n\nMon, January 25, 2027\n\nResources\n\nRead:\n\nRequired: Johnson (2010); Blumberg & Adolph (2023)\nRecommended: Stiles, Brown, Haist, & Jernigan (2015)\n\nSlides: | html |\n\n\n\nActivity\n\n\n\n\n\n\n\n\n\nWarningUnder construction\n\n\n\nThis activity is still under development."
   },
   {
     "objectID": "psy-548-cognitive-development-2027-spring.html#week-04",
@@ -3946,7 +3946,7 @@
     "href": "psy-548-cognitive-development-2027-spring.html#week-08",
     "title": "Cognitive Development",
     "section": "Week 08",
-    "text": "Week 08\n\nMonday, March 1, 2027\nPerceptual development\n\nResources\n\nRead: R. Siegler & Alibali (2021) Chapter 5\nSlides: | html |\nExplore:\n\nJupyter notebook on modeling infant habituation, Anthropic (2026).\n\n\n\n\n\nActivity\n\n\n\n\n\n\nWarningUnder construction\n\n\n\nThis activity is still under development."
+    "text": "Week 08\n\nMonday, March 1, 2027\nPerceptual development\n\nResources\n\nRead: R. Siegler & Alibali (2021) Chapter 5\nSlides: | html |\n\n\n\nActivity\n\nWork through the Jupyter notebook on modeling infant habituation, Anthropic (2026)."
   },
   {
     "objectID": "psy-548-cognitive-development-2027-spring.html#spring-break",
@@ -3960,14 +3960,14 @@
     "href": "psy-548-cognitive-development-2027-spring.html#week-09",
     "title": "Cognitive Development",
     "section": "Week 09",
-    "text": "Week 09\nLanguage development\n\nMon, March 15, 2027\n\nResources\n\nRead: R. Siegler & Alibali (2021) Chapter 6\nSlides: | html |\n\n\n\n\nActivity\n\n\n\n\n\n\nWarningUnder construction\n\n\n\nThis activity is still under development."
+    "text": "Week 09\nLanguage development\n\nMon, March 15, 2027\n\nResources\n\nRead: R. Siegler & Alibali (2021) Chapter 6\nSlides: | html |\n\n\n\n\nActivity\n \n\n\n\n\n\n\nWarningUnder construction\n\n\n\nThis activity is still under development."
   },
   {
     "objectID": "psy-548-cognitive-development-2027-spring.html#week-10",
     "href": "psy-548-cognitive-development-2027-spring.html#week-10",
     "title": "Cognitive Development",
     "section": "Week 10",
-    "text": "Week 10\nMemory and Conceptual development\n\nMon, March 22, 2027\n\nResources\n\nRead: R. Siegler & Alibali (2021) Chapter 7; R. Siegler & Alibali (2021) Chapter 8; Mandler (1992)\nSlides: | html |\nStudent Presentation E: Naive psychology (Presenter: TBD; Discussant: TBD)\n\nRead: Onishi & Baillargeon (2005); Wellman (2012); Ding, Wellman, Wang, Fu, & Lee (2015)"
+    "text": "Week 10\nMemory and Conceptual development\n\nMon, March 22, 2027\n\nResources\n\nRead:\n\nRequired:R. Siegler & Alibali (2021) Chapter 7; R. Siegler & Alibali (2021) Chapter 8\nRecommended: Mandler (1992)\n\nSlides: | html |\nStudent Presentation E: Naive psychology (Presenter: TBD; Discussant: TBD)\n\nRead: Onishi & Baillargeon (2005); Wellman (2012); Ding, Wellman, Wang, Fu, & Lee (2015)"
   },
   {
     "objectID": "psy-548-cognitive-development-2027-spring.html#week-11",
@@ -3981,7 +3981,7 @@
     "href": "psy-548-cognitive-development-2027-spring.html#week-12",
     "title": "Cognitive Development",
     "section": "Week 12",
-    "text": "Week 12\nNativism, core knowlege, and its discontents\n\nMon, April 5, 2027\n\nResources\n\nGeneral Readings: Spelke & Kinzler (2007); Spencer, Blumberg, et al. (2009); Spelke & Kinzler (2009); Landau (2009); Spencer, Samuelson, et al. (2009)\nSlides: | html |\n\n\n\n\nActivity\n\n\n\n\n\n\nWarningUnder construction\n\n\n\nThis activity is still under development."
+    "text": "Week 12\nNativism, core knowlege, and its discontents\n\nMon, April 5, 2027\n\nResources\n\nGeneral Readings:\n\nRequired: Spelke & Kinzler (2007); Spencer, Blumberg, et al. (2009)\nRecommended: Spelke & Kinzler (2009); Landau (2009); Spencer, Samuelson, et al. (2009)\n\nSlides: | html |\n\n\n\n\nActivity\n\n\n\n\n\n\nWarningUnder construction\n\n\n\nThis activity is still under development."
   },
   {
     "objectID": "psy-548-cognitive-development-2027-spring.html#week-13",
@@ -3995,7 +3995,7 @@
     "href": "psy-548-cognitive-development-2027-spring.html#week-14",
     "title": "Cognitive Development",
     "section": "Week 14",
-    "text": "Week 14\nEmergentism & dynamic systems\n\nMon, April 19, 2027\n\nResources\n\nRead: Thelen & Bates (2003); Perone & Simmering (2017) OR Thelen & Smith (2007)\nSupplemental: Lorenz System\nSlides: | html |\n\n\n\n\nActivity\n\n\n\n\n\n\nWarningUnder construction\n\n\n\nThis activity is still under development."
+    "text": "Week 14\nEmergentism & dynamic systems\n\nMon, April 19, 2027\n\nResources\n\nRead:\n\nRequired: Thelen & Bates (2003)\nRecommended: Perone & Simmering (2017); Thelen & Smith (2007)\n\nSupplemental: Lorenz System\nSlides: | html |\n\n\n\n\nActivity\n\n\n\n\n\n\nWarningUnder construction\n\n\n\nThis activity is still under development."
   },
   {
     "objectID": "psy-548-cognitive-development-2027-spring.html#week-15",
