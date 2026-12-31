@@ -25,43 +25,47 @@ For Spring 2027, I have also made significant use of Claude [@claude-ai].
 #### Resources
 
 - *Read*: 
-  - *Required*: @Siegler2021-py Chapters 1 & 3; @Simmering2010-ba 
-  - *Recommended*: @Bayne2019-ot; @Newell1973-ic; @Ritter2014-eq Chapter 11
+  - *Required*: @Siegler2021-py Chapters 1 & 3; @Simmering2010-ba; @Bayne2019-ot
+  - *Recommended*: @Newell1973-ic (skim for core ideas); @Ritter2014-eq Chapter 11 (skim for use in Exercise 01)
 - *Slides*: | [html](slides/wk-01-intro.qmd) |
 
 #### Activity
 
-- Work through [Exercise 01](exercises/ex-01.qmd)
+- Complete [Exercise 01](exercises/ex-01.qmd)
 
 #### Assignment
 
-- Complete presentation/discussant preference [survey](https://forms.gle/APLUfPEb7MArtfedA). (Sign-in with your PSU access ID, e.g., rog1).
+- Complete paper presentation/discussant preference [survey](https://forms.gle/APLUfPEb7MArtfedA). (Sign-in with your PSU access ID, e.g., rog1).
 
 ## Week 02
-
-<!-- *What develops, when, and how?* -->
 
 ### Mon, January 18, 2027
 
 **NO CLASS • Martin Luther King, Jr. Holiday**
 
-<!-- #### Resources -->
-
-<!-- - *Read*:  -->
-<!--   - *Required* @Wohlwill1970-lp; @Adolph2011-hb; @Cao2025-of; @Bornstein2017-hx -->
-<!--   - *Recommended*: @Breit2024-xo (abstract and Figure 2, at least) -->
-<!-- - *Slides*: | [html](slides/wk-02.qmd) |  -->
-
-<!-- #### *Activity*: -->
-
-<!-- - Work through [Jupyter notebook](https://colab.research.google.com/drive/1GkQjRmqLfKhe9nAUwe-LBNaMBVky7q6n?usp=sharing) on developmental milestone batteries, @claude-ai. -->
-<!-- <!-- - Begin heart rate data collection -->
-
 ## Week 03
+
+*What develops, when, and how?*
+
+### Mon, January 25, 2027
+
+#### Resources
+
+- *Read*:
+  - *Required*: @Wohlwill1970-lp; @Adolph2011-hb; @Cao2025-of; @Bornstein2017-hx
+  - *Recommended*: @Breit2024-xo (abstract and Figure 2, at least)
+- *Slides*: | [html]() |
+
+#### *Activity*:
+
+- Work through [Jupyter notebook](https://colab.research.google.com/drive/1GkQjRmqLfKhe9nAUwe-LBNaMBVky7q6n?usp=sharing) on developmental milestone batteries, @claude-ai.
+- Begin heart rate data collection
+
+## Week 04
 
 *Brain and cognitive development*
 
-### Mon, January 25, 2027
+### Mon, February 1, 2027
 
 #### Resources
 
@@ -72,22 +76,11 @@ For Spring 2027, I have also made significant use of Claude [@claude-ai].
 
 #### Activity
 
-<!--   - Input/processing/output pathway -->
-<!--   - Continue/finish heart rate data collection -->
-<!--   - [Jupyter notebook] on stability in measures, @claude-ai. -->
+- Work through [Jupyter notebook](https://colab.research.google.com/drive/13AQwTfZC8Ea2kKXxfLAqTu8J28KKMl9d#scrollTo=c25) on stability in measurement, including psychophysiological measures, @claude-ai.
 
-::: {.callout-warning}
-## Under construction
-
-This activity is still under development.
-
-:::
-
-## Week 04
+## Week 05
 
 *Piaget*
-
-### Mon, February 1, 2027
 
 #### Resources
 
@@ -103,11 +96,11 @@ This activity is still under development.
 
 :::
 
-## Week 05
+### Mon, February 8, 2027
+  
+## Week 06
 
 *Piaget: Deep dive*
-
-### Mon, February 8, 2027
 
 #### Resources
 
@@ -115,12 +108,14 @@ This activity is still under development.
   - *Read*: @Elkind1961-ns; @Gelman1972-we
 - *Student presentation B*: When does object permanence emerge? (*Presenter*: TBD; *Discussant*: TBD)
   - *Read*: @Baillargeon1985-vl; @Baillargeon2008-gz
-  
-## Week 06
+
+### Mon, February 15, 2027
+
+## Week 07
 
 *Sociocultural development*
 
-### Mon, February 15, 2027
+### Monday, February 22, 2027
 
 #### Resources
 
@@ -136,11 +131,11 @@ This activity is still under development.
 
 :::
 
-## Week 07
+## Week 08
 
 *Sociocultural development: Deep dive*
 
-### Monday, February 22, 2027
+### Monday, March 1, 2027
 
 #### Resources
 
@@ -149,30 +144,32 @@ This activity is still under development.
 - *Student Presentation D*: Gesture (*Presenter*: TBD; *Discusant*: TBD)
   - *Read*: @Novack2015-kl; @Wakefield2018-tq
 
-## Week 08
-
-### Monday, March 1, 2027
-
-*Perceptual development*
-
-#### Resources
-
-- *Read*: @Siegler2021-py Chapter 5
-- *Slides*: | [html]() | 
-
-#### Activity
-
-- Work through the [Jupyter notebook](https://colab.research.google.com/drive/1QK7AyqyXRLvx4YzKnBmVrj8WRAlbuDLj?usp=sharing) on modeling infant habituation, @claude-ai.
-
 ## Spring Break
 
 **NO CLASS**
 
 ## Week 09
 
-*Language development*
+*Perceptual development*
+
+#### Resources
+
+- *Read*: 
+  - *Required*: @Siegler2021-py Chapter 5; @Maurer1999-yz; @Eimas1975-mz
+  - *Recommended*: @Kuhl2006-wc
+- *Slides*: | [html]() | 
+
+#### Activity
+
+- Work through the [Jupyter notebook](https://colab.research.google.com/drive/1QK7AyqyXRLvx4YzKnBmVrj8WRAlbuDLj?usp=sharing) on modeling infant habituation, @claude-ai.
 
 ### Mon, March 15, 2027
+
+*Language development*
+
+## Week 10
+
+### Mon, March 22, 2027
 
 #### Resources
  
@@ -181,8 +178,9 @@ This activity is still under development.
 
 ### Activity
 
-  <!-- - Explore [Wordbank](https://wordbank.stanford.edu) -->
-  <!-- - Explore public data on [TalkBank](https://talkbank.org/childes/) -->
+- Tentative ideas
+  - Explore [Wordbank](https://wordbank.stanford.edu)
+  - Explore public data on [TalkBank](https://talkbank.org/childes/)
 
 ::: {.callout-warning}
 ## Under construction
@@ -191,11 +189,11 @@ This activity is still under development.
 
 :::
 
-## Week 10
+## Week 11
 
 *Memory and Conceptual development*
 
-### Mon, March 22, 2027
+### Mon, March 29, 2027
 
 #### Resources
 
@@ -207,26 +205,6 @@ This activity is still under development.
   - *Read*: @Onishi2005-co; @Wellman2012-ny; @Ding2015-bp
   
 #### Activity
-
-::: {.callout-warning}
-## Under construction
-
-This activity is still under development.
-
-:::
-
-## Week 11
-
-*Problem solving*
-
-### Mon, March 29, 2027
-
-#### Resources
-
-- *Read*: @Siegler2021-py Chapter 9; @Siegler1976-aa
-- *Slides*: | [html]() | 
-
-### Activity
 
 ::: {.callout-warning}
 ## Under construction
